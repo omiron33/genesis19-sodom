@@ -1,0 +1,5208 @@
+{
+"source": "force-aligned to the separated vocal (local torchaudio CTC), checked against local Whisper; machine estimates",
+"whisperAgreement": 0.927,
+"duration": 372.4,
+"bpm": 85.71,
+"beats": [
+0.3,
+1.01,
+1.71,
+2.44,
+3.1,
+3.79,
+4.52,
+5.19,
+5.88,
+6.59,
+7.28,
+7.97,
+8.69,
+9.39,
+10.09,
+10.79,
+11.45,
+12.13,
+12.87,
+13.53,
+14.19,
+14.85,
+15.51,
+16.19,
+16.9,
+17.59,
+18.31,
+18.98,
+19.69,
+20.39,
+21.08,
+21.78,
+22.45,
+23.11,
+23.85,
+24.57,
+25.26,
+25.92,
+26.66,
+27.37,
+28.04,
+28.76,
+29.47,
+30.15,
+30.86,
+31.55,
+32.27,
+32.93,
+33.63,
+34.32,
+35.04,
+35.71,
+36.44,
+37.11,
+37.83,
+38.5,
+39.2,
+39.9,
+40.62,
+41.29,
+42.0,
+42.69,
+43.4,
+44.09,
+44.78,
+45.49,
+46.16,
+46.88,
+47.58,
+48.27,
+48.98,
+49.67,
+50.37,
+51.06,
+51.75,
+52.46,
+53.17,
+53.85,
+54.56,
+55.25,
+55.94,
+56.64,
+57.34,
+58.03,
+58.73,
+59.43,
+60.13,
+60.82,
+61.51,
+62.21,
+62.92,
+63.61,
+64.3,
+65.0,
+65.7,
+66.39,
+67.09,
+67.78,
+68.49,
+69.18,
+69.87,
+70.57,
+71.27,
+71.96,
+72.66,
+73.35,
+74.05,
+74.74,
+75.44,
+76.13,
+76.83,
+77.52,
+78.2,
+78.92,
+79.62,
+80.31,
+81.01,
+81.7,
+82.4,
+83.08,
+83.79,
+84.49,
+85.15,
+85.88,
+86.58,
+87.27,
+87.97,
+88.64,
+89.36,
+90.05,
+90.75,
+91.44,
+92.14,
+92.84,
+93.53,
+94.22,
+94.92,
+95.61,
+96.31,
+97.0,
+97.7,
+98.39,
+99.09,
+99.78,
+100.47,
+101.16,
+101.87,
+102.6,
+103.26,
+103.93,
+104.6,
+105.33,
+106.03,
+106.72,
+107.42,
+108.1,
+108.79,
+109.49,
+110.18,
+110.87,
+111.56,
+112.25,
+112.94,
+113.63,
+114.32,
+115.02,
+115.71,
+116.4,
+117.09,
+117.78,
+118.47,
+119.16,
+119.85,
+120.53,
+121.24,
+121.92,
+122.61,
+123.3,
+123.99,
+124.69,
+125.38,
+126.07,
+126.76,
+127.45,
+128.12,
+128.83,
+129.51,
+130.21,
+130.89,
+131.59,
+132.25,
+132.97,
+133.65,
+134.35,
+135.03,
+135.72,
+136.41,
+137.1,
+137.79,
+138.46,
+139.17,
+139.86,
+140.55,
+141.24,
+141.93,
+142.62,
+143.31,
+144.0,
+144.68,
+145.37,
+146.06,
+146.75,
+147.44,
+148.13,
+148.81,
+149.49,
+150.2,
+150.9,
+151.58,
+152.27,
+152.96,
+153.62,
+154.35,
+155.03,
+155.73,
+156.4,
+157.14,
+157.8,
+158.47,
+159.19,
+159.87,
+160.54,
+161.27,
+161.93,
+162.66,
+163.34,
+164.04,
+164.75,
+165.44,
+166.14,
+166.84,
+167.54,
+168.24,
+168.95,
+169.65,
+170.36,
+171.06,
+171.76,
+172.46,
+173.12,
+173.86,
+174.57,
+175.26,
+175.96,
+176.67,
+177.36,
+178.06,
+178.75,
+179.47,
+180.16,
+180.85,
+181.56,
+182.27,
+182.96,
+183.65,
+184.34,
+185.06,
+185.73,
+186.45,
+187.15,
+187.82,
+188.53,
+189.22,
+189.92,
+190.61,
+191.31,
+192.0,
+192.7,
+193.39,
+194.09,
+194.79,
+195.49,
+196.2,
+196.93,
+197.61,
+198.29,
+198.97,
+199.64,
+200.38,
+201.11,
+201.8,
+202.5,
+203.2,
+203.89,
+204.55,
+205.28,
+205.98,
+206.68,
+207.38,
+208.07,
+208.77,
+209.47,
+210.16,
+210.86,
+211.55,
+212.25,
+212.94,
+213.63,
+214.33,
+215.02,
+215.73,
+216.41,
+217.11,
+217.81,
+218.5,
+219.19,
+219.89,
+220.58,
+221.28,
+221.97,
+222.67,
+223.36,
+224.06,
+224.75,
+225.44,
+226.13,
+226.83,
+227.52,
+228.21,
+228.9,
+229.6,
+230.28,
+230.98,
+231.67,
+232.37,
+233.05,
+233.74,
+234.43,
+235.13,
+235.82,
+236.51,
+237.19,
+237.89,
+238.58,
+239.25,
+239.96,
+240.65,
+241.34,
+242.03,
+242.72,
+243.41,
+244.1,
+244.8,
+245.49,
+246.17,
+246.87,
+247.56,
+248.25,
+248.94,
+249.63,
+250.32,
+251.01,
+251.7,
+252.39,
+253.08,
+253.75,
+254.43,
+255.1,
+255.84,
+256.5,
+257.16,
+257.9,
+258.6,
+259.34,
+260.01,
+260.71,
+261.41,
+262.12,
+262.82,
+263.52,
+264.22,
+264.93,
+265.63,
+266.33,
+267.03,
+267.74,
+268.44,
+269.14,
+269.84,
+270.55,
+271.25,
+271.95,
+272.65,
+273.35,
+274.05,
+274.75,
+275.44,
+276.15,
+276.86,
+277.55,
+278.25,
+278.93,
+279.65,
+280.35,
+281.05,
+281.75,
+282.45,
+283.15,
+283.85,
+284.55,
+285.24,
+285.94,
+286.64,
+287.34,
+288.04,
+288.73,
+289.43,
+290.13,
+290.8,
+291.52,
+292.22,
+292.91,
+293.62,
+294.31,
+295.01,
+295.72,
+296.4,
+297.1,
+297.8,
+298.49,
+299.19,
+299.89,
+300.6,
+301.29,
+301.98,
+302.69,
+303.35,
+304.08,
+304.78,
+305.48,
+306.16,
+306.87,
+307.54,
+308.27,
+308.95,
+309.65,
+310.36,
+311.05,
+311.75,
+312.43,
+313.15,
+313.84,
+314.54,
+315.23,
+315.94,
+316.63,
+317.32,
+318.0,
+318.73,
+319.42,
+320.11,
+320.81,
+321.52,
+322.21,
+322.91,
+323.6,
+324.3,
+325.0,
+325.69,
+326.39,
+327.09,
+327.79,
+328.48,
+329.17,
+329.9,
+330.6,
+331.31,
+332.02,
+332.7,
+333.44,
+334.15,
+334.87,
+335.57,
+336.28,
+336.99,
+337.7,
+338.41,
+339.08,
+339.77,
+340.48,
+341.14,
+341.81,
+342.47,
+343.17,
+343.88,
+344.59,
+345.29,
+346.0,
+346.71,
+347.41,
+348.12,
+348.83,
+349.53,
+350.24,
+350.94,
+351.65,
+352.37,
+353.07,
+353.79,
+354.5,
+355.22,
+355.93,
+356.63,
+357.35,
+358.06,
+358.78,
+359.48,
+360.19,
+360.91,
+361.62,
+362.33,
+363.04,
+363.76,
+364.47,
+365.19,
+365.91,
+366.62,
+367.32,
+368.04,
+368.72,
+369.39,
+370.12,
+370.83,
+371.53,
+372.21
+],
+"lines": [
+{
+"text": "At evening two angels came to Sodom.",
+"start": 10.541,
+"end": 13.761
+},
+{
+"text": "Lot sat at the city gate.",
+"start": 15.121,
+"end": 16.821
+},
+{
+"text": "He rose to meet them, bowed low,",
+"start": 17.741,
+"end": 19.581
+},
+{
+"text": "face to earth, and said:",
+"start": 20.321,
+"end": 21.741
+},
+{
+"text": "\u201cMy lords, come to your servant\u2019s home.",
+"start": 22.101,
+"end": 25.061
+},
+{
+"text": "Rest from your journey; wash your feet.",
+"start": 25.241,
+"end": 27.561
+},
+{
+"text": "Rise early and be on your way.\u201d",
+"start": 28.382,
+"end": 30.142
+},
+{
+"text": "They said, \u201cNo, we\u2019ll sleep in the street.\u201d",
+"start": 30.302,
+"end": 33.102
+},
+{
+"text": "But Lot urged them, and they came in.",
+"start": 34.462,
+"end": 38.122
+},
+{
+"text": "He prepared a feast, baked unleavened bread,",
+"start": 38.522,
+"end": 41.582
+},
+{
+"text": "and they ate.",
+"start": 42.902,
+"end": 43.522
+},
+{
+"text": "Before they lay down to sleep,",
+"start": 45.262,
+"end": 47.163
+},
+{
+"text": "men of Sodom surrounded the house,",
+"start": 47.903,
+"end": 50.143
+},
+{
+"text": "young and old, all the people together.",
+"start": 50.343,
+"end": 52.803
+},
+{
+"text": "They called to Lot: \u201cWhere are the men",
+"start": 54.703,
+"end": 57.383
+},
+{
+"text": "who came to your house tonight?",
+"start": 58.343,
+"end": 60.203
+},
+{
+"text": "Bring them out to us;",
+"start": 60.443,
+"end": 61.623
+},
+{
+"text": "we want to lie with them.\u201d",
+"start": 62.363,
+"end": 64.143
+},
+{
+"text": "Lot went out to the porch",
+"start": 66.1,
+"end": 68.104
+},
+{
+"text": "and shut the door behind him.",
+"start": 68.224,
+"end": 70.524
+},
+{
+"text": "He said, \u201cPlease, my brothers,",
+"start": 70.724,
+"end": 73.224
+},
+{
+"text": "do not do this wicked thing.\u201d",
+"start": 73.684,
+"end": 75.504
+},
+{
+"text": "\u201cI have two daughters who have known no man.",
+"start": 77.444,
+"end": 80.424
+},
+{
+"text": "I\u2019ll bring them out; do as you please.",
+"start": 80.504,
+"end": 82.684
+},
+{
+"text": "Only do no harm to these men,",
+"start": 82.824,
+"end": 84.725
+},
+{
+"text": "who came beneath my roof for shelter.\u201d",
+"start": 84.985,
+"end": 87.585
+},
+{
+"text": "\u201cStand back! You came here as a stranger,",
+"start": 88.225,
+"end": 91.125
+},
+{
+"text": "and now you judge us? We\u2019ll harm you",
+"start": 91.305,
+"end": 94.005
+},
+{
+"text": "more than them.\u201d They pressed Lot hard",
+"start": 94.245,
+"end": 97.025
+},
+{
+"text": "and drew near to break the door.",
+"start": 97.225,
+"end": 99.185
+},
+{
+"text": "The men reached out, pulled Lot inside,",
+"start": 100.285,
+"end": 102.846
+},
+{
+"text": "and shut the door.",
+"start": 102.966,
+"end": 105.266
+},
+{
+"text": "They struck the men at the doorway blind,",
+"start": 110.486,
+"end": 113.366
+},
+{
+"text": "small and great; they wore themselves out",
+"start": 113.526,
+"end": 116.226
+},
+{
+"text": "trying to find the door.",
+"start": 116.366,
+"end": 119.366
+},
+{
+"text": "The men said to Lot, \u201cDo you have here",
+"start": 120.686,
+"end": 123.167
+},
+{
+"text": "sons-in-law, sons, daughters,",
+"start": 123.287,
+"end": 125.407
+},
+{
+"text": "or any other friend in the city?",
+"start": 125.667,
+"end": 127.927
+},
+{
+"text": "Bring them out of this place.\u201d",
+"start": 129.147,
+"end": 130.587
+},
+{
+"text": "\u201cWe are about to destroy it.",
+"start": 131.727,
+"end": 133.527
+},
+{
+"text": "Its outcry has risen before the Lord;",
+"start": 134.167,
+"end": 137.247
+},
+{
+"text": "the Lord sent us to destroy it.\u201d",
+"start": 137.287,
+"end": 140.188
+},
+{
+"text": "Lot went to his sons-in-law,",
+"start": 141.348,
+"end": 146.828
+},
+{
+"text": "who had married his daughters:",
+"start": 146.928,
+"end": 149.188
+},
+{
+"text": "\u201cGet up, leave this place!",
+"start": 149.508,
+"end": 151.328
+},
+{
+"text": "The Lord will destroy the city.\u201d",
+"start": 152.088,
+"end": 154.228
+},
+{
+"text": "But they thought he was speaking nonsense.",
+"start": 155.188,
+"end": 157.508
+},
+{
+"text": "At dawn the angels urged Lot:",
+"start": 159.389,
+"end": 161.189
+},
+{
+"text": "\u201cGet up! Take your wife and your two daughters.",
+"start": 161.589,
+"end": 164.289
+},
+{
+"text": "Leave, or the city\u2019s guilt will sweep you away.\u201d",
+"start": 164.409,
+"end": 168.389
+},
+{
+"text": "They were troubled. The angels took his hand,",
+"start": 171.369,
+"end": 174.129
+},
+{
+"text": "his wife\u2019s hand, and the hands",
+"start": 174.229,
+"end": 176.109
+},
+{
+"text": "of his two daughters,",
+"start": 176.209,
+"end": 177.41
+},
+{
+"text": "because the Lord spared him.",
+"start": 177.53,
+"end": 179.29
+},
+{
+"text": "When they brought them out, they said,",
+"start": 179.79,
+"end": 181.59
+},
+{
+"text": "\u201cSave your life! Don\u2019t look back;",
+"start": 181.86,
+"end": 184.63
+},
+{
+"text": "don\u2019t stop anywhere in the plain.",
+"start": 184.75,
+"end": 187.17
+},
+{
+"text": "Escape to the mountain, or you\u2019ll be swept away.\u201d",
+"start": 187.65,
+"end": 192.73
+},
+{
+"text": "Lot said to them, \u201cPlease, my lord,\u201d",
+"start": 194.03,
+"end": 197.591
+},
+{
+"text": "\u201cYour servant has found mercy with you.",
+"start": 198.711,
+"end": 201.791
+},
+{
+"text": "You have shown your great righteousness toward me",
+"start": 202.671,
+"end": 205.271
+},
+{
+"text": "so that my life may be spared.",
+"start": 205.431,
+"end": 207.831
+},
+{
+"text": "But I cannot reach the mountain;",
+"start": 207.891,
+"end": 210.191
+},
+{
+"text": "disaster may overtake me, and I will die.\u201d",
+"start": 210.691,
+"end": 214.552
+},
+{
+"text": "\u201cLook, that city is near enough to flee to,",
+"start": 215.652,
+"end": 218.252
+},
+{
+"text": "and it is small. There I may be kept safe;",
+"start": 218.772,
+"end": 220.872
+},
+{
+"text": "is it not a little place?",
+"start": 221.672,
+"end": 223.092
+},
+{
+"text": "Because of you, my life will be spared.\u201d",
+"start": 223.532,
+"end": 227.152
+},
+{
+"text": "He said, \u201cI will grant this too:",
+"start": 227.192,
+"end": 229.072
+},
+{
+"text": "I will not destroy the city you have named.\u201d",
+"start": 229.832,
+"end": 232.592
+},
+{
+"text": "\u201cHurry there; I can do nothing",
+"start": 232.672,
+"end": 235.033
+},
+{
+"text": "until you arrive.\u201d So the city was called Segor.",
+"start": 235.673,
+"end": 239.593
+},
+{
+"text": "The sun had risen over the land",
+"start": 240.433,
+"end": 242.293
+},
+{
+"text": "when Lot entered Segor.",
+"start": 242.393,
+"end": 244.333
+},
+{
+"text": "Then the Lord rained fire and brimstone",
+"start": 244.433,
+"end": 246.653
+},
+{
+"text": "on Sodom and Gomorrha,",
+"start": 246.693,
+"end": 247.873
+},
+{
+"text": "from the Lord out of heaven.",
+"start": 247.913,
+"end": 249.253
+},
+{
+"text": "He overthrew those cities,",
+"start": 249.773,
+"end": 251.474
+},
+{
+"text": "the whole plain, all who lived there,",
+"start": 251.534,
+"end": 253.594
+},
+{
+"text": "and every plant growing from the ground.",
+"start": 253.674,
+"end": 255.654
+},
+{
+"text": "Lot\u2019s wife looked back,",
+"start": 255.754,
+"end": 257.274
+},
+{
+"text": "and became a pillar of salt.",
+"start": 257.954,
+"end": 260.214
+},
+{
+"text": "Early in the morning Abraam went",
+"start": 261.814,
+"end": 263.754
+},
+{
+"text": "to the place where he had stood",
+"start": 263.874,
+"end": 265.654
+},
+{
+"text": "before the Lord.",
+"start": 265.954,
+"end": 267.034
+},
+{
+"text": "He looked toward Sodom and Gomorrha,",
+"start": 267.574,
+"end": 269.414
+},
+{
+"text": "toward all the surrounding land.",
+"start": 269.674,
+"end": 272.095
+},
+{
+"text": "A flame rose from the earth,",
+"start": 272.155,
+"end": 273.595
+},
+{
+"text": "smoke like a furnace.",
+"start": 273.975,
+"end": 275.115
+},
+{
+"text": "When God destroyed the cities of the plain,",
+"start": 275.215,
+"end": 277.615
+},
+{
+"text": "God remembered Abraam",
+"start": 277.755,
+"end": 279.095
+},
+{
+"text": "and brought Lot out of the ruin,",
+"start": 279.175,
+"end": 280.615
+},
+{
+"text": "from the cities where he had lived.",
+"start": 280.695,
+"end": 282.635
+},
+{
+"text": "Lot left Segor and lived in the mountain",
+"start": 283.115,
+"end": 285.695
+},
+{
+"text": "with his two daughters. He feared to stay",
+"start": 285.755,
+"end": 288.175
+},
+{
+"text": "in Segor, so they lived together in a cave.",
+"start": 288.315,
+"end": 292.176
+},
+{
+"text": "The older daughter said to the younger,",
+"start": 293.456,
+"end": 295.316
+},
+{
+"text": "\u201cOur father is old, and no one on earth",
+"start": 295.556,
+"end": 297.876
+},
+{
+"text": "will come to us as is the way throughout the earth.\u201d",
+"start": 297.996,
+"end": 301.136
+},
+{
+"text": "\u201cCome, let\u2019s give our father wine,",
+"start": 302.296,
+"end": 304.756
+},
+{
+"text": "lie with him, and raise up children",
+"start": 305.096,
+"end": 307.737
+},
+{
+"text": "from our father.\u201d",
+"start": 307.897,
+"end": 308.597
+},
+{
+"text": "That night they gave their father wine.",
+"start": 309.457,
+"end": 311.797
+},
+{
+"text": "The older daughter lay with him that night.",
+"start": 311.957,
+"end": 314.637
+},
+{
+"text": "He did not know when he slept",
+"start": 314.717,
+"end": 316.197
+},
+{
+"text": "or when he rose.",
+"start": 316.477,
+"end": 317.437
+},
+{
+"text": "The next day the older said,",
+"start": 317.497,
+"end": 319.577
+},
+{
+"text": "\u201cLast night I lay with our father.",
+"start": 319.677,
+"end": 322.217
+},
+{
+"text": "Let\u2019s give him wine again tonight;",
+"start": 322.357,
+"end": 324.457
+},
+{
+"text": "you go in and lie with him,",
+"start": 324.517,
+"end": 326.438
+},
+{
+"text": "so we may raise up children from him.\u201d",
+"start": 326.578,
+"end": 329.558
+},
+{
+"text": "That night they gave their father wine again.",
+"start": 329.718,
+"end": 332.938
+},
+{
+"text": "The younger daughter lay with him;",
+"start": 333.278,
+"end": 334.858
+},
+{
+"text": "he did not know when he slept",
+"start": 335.758,
+"end": 337.218
+},
+{
+"text": "nor when he rose.",
+"start": 337.338,
+"end": 338.458
+},
+{
+"text": "Both daughters of Lot conceived by their father.",
+"start": 339.098,
+"end": 342.238
+},
+{
+"text": "The older bore a son, and named him Moab,",
+"start": 342.458,
+"end": 345.039
+},
+{
+"text": "\u201cFrom my father.\u201d He became the father",
+"start": 345.099,
+"end": 347.239
+},
+{
+"text": "of the Moabites to this day.",
+"start": 347.319,
+"end": 349.239
+},
+{
+"text": "The younger bore a son, and named him Amman,",
+"start": 350.299,
+"end": 352.779
+},
+{
+"text": "\u201cSon of my family.\u201d He became the father",
+"start": 353.199,
+"end": 355.699
+},
+{
+"text": "of the Ammanites to this day.",
+"start": 355.819,
+"end": 357.539
+}
+],
+"words": [
+{
+"w": "At",
+"start": 10.541,
+"end": 10.601
+},
+{
+"w": "evening",
+"start": 10.701,
+"end": 11.041
+},
+{
+"w": "two",
+"start": 11.621,
+"end": 11.841
+},
+{
+"w": "angels",
+"start": 12.181,
+"end": 12.581
+},
+{
+"w": "came",
+"start": 12.681,
+"end": 13.061
+},
+{
+"w": "to",
+"start": 13.201,
+"end": 13.281
+},
+{
+"w": "Sodom.",
+"start": 13.401,
+"end": 13.761
+},
+{
+"w": "Lot",
+"start": 15.121,
+"end": 15.321
+},
+{
+"w": "sat",
+"start": 15.461,
+"end": 15.801
+},
+{
+"w": "at",
+"start": 15.861,
+"end": 15.921
+},
+{
+"w": "the",
+"start": 15.961,
+"end": 16.061
+},
+{
+"w": "city",
+"start": 16.141,
+"end": 16.421
+},
+{
+"w": "gate.",
+"start": 16.521,
+"end": 16.821
+},
+{
+"w": "He",
+"start": 17.741,
+"end": 17.821
+},
+{
+"w": "rose",
+"start": 17.921,
+"end": 18.121
+},
+{
+"w": "to",
+"start": 18.161,
+"end": 18.221
+},
+{
+"w": "meet",
+"start": 18.321,
+"end": 18.521
+},
+{
+"w": "them,",
+"start": 18.641,
+"end": 18.781
+},
+{
+"w": "bowed",
+"start": 18.981,
+"end": 19.241
+},
+{
+"w": "low,",
+"start": 19.341,
+"end": 19.581
+},
+{
+"w": "face",
+"start": 20.321,
+"end": 20.601
+},
+{
+"w": "to",
+"start": 20.701,
+"end": 20.801
+},
+{
+"w": "earth,",
+"start": 20.941,
+"end": 21.141
+},
+{
+"w": "and",
+"start": 21.281,
+"end": 21.361
+},
+{
+"w": "said:",
+"start": 21.481,
+"end": 21.741
+},
+{
+"w": "\u201cMy",
+"start": 22.101,
+"end": 22.261
+},
+{
+"w": "lords,",
+"start": 22.421,
+"end": 22.961
+},
+{
+"w": "come",
+"start": 23.121,
+"end": 23.401
+},
+{
+"w": "to",
+"start": 23.481,
+"end": 23.561
+},
+{
+"w": "your",
+"start": 23.641,
+"end": 23.761
+},
+{
+"w": "servant\u2019s",
+"start": 23.841,
+"end": 24.421
+},
+{
+"w": "home.",
+"start": 24.541,
+"end": 25.061
+},
+{
+"w": "Rest",
+"start": 25.241,
+"end": 25.481
+},
+{
+"w": "from",
+"start": 25.561,
+"end": 25.681
+},
+{
+"w": "your",
+"start": 25.741,
+"end": 25.881
+},
+{
+"w": "journey;",
+"start": 25.941,
+"end": 26.421
+},
+{
+"w": "wash",
+"start": 26.561,
+"end": 26.841
+},
+{
+"w": "your",
+"start": 26.961,
+"end": 27.141
+},
+{
+"w": "feet.",
+"start": 27.301,
+"end": 27.561
+},
+{
+"w": "Rise",
+"start": 28.382,
+"end": 28.722
+},
+{
+"w": "early",
+"start": 28.822,
+"end": 29.082
+},
+{
+"w": "and",
+"start": 29.162,
+"end": 29.222
+},
+{
+"w": "be",
+"start": 29.282,
+"end": 29.382
+},
+{
+"w": "on",
+"start": 29.562,
+"end": 29.622
+},
+{
+"w": "your",
+"start": 29.702,
+"end": 29.882
+},
+{
+"w": "way.\u201d",
+"start": 29.982,
+"end": 30.142
+},
+{
+"w": "They",
+"start": 30.302,
+"end": 30.422
+},
+{
+"w": "said,",
+"start": 30.482,
+"end": 30.682
+},
+{
+"w": "\u201cNo,",
+"start": 30.822,
+"end": 30.962
+},
+{
+"w": "we\u2019ll",
+"start": 31.862,
+"end": 32.042
+},
+{
+"w": "sleep",
+"start": 32.142,
+"end": 32.382
+},
+{
+"w": "in",
+"start": 32.462,
+"end": 32.522
+},
+{
+"w": "the",
+"start": 32.562,
+"end": 32.642
+},
+{
+"w": "street.\u201d",
+"start": 32.782,
+"end": 33.102
+},
+{
+"w": "But",
+"start": 34.462,
+"end": 34.562
+},
+{
+"w": "Lot",
+"start": 34.662,
+"end": 34.882
+},
+{
+"w": "urged",
+"start": 35.122,
+"end": 35.382
+},
+{
+"w": "them,",
+"start": 35.442,
+"end": 35.602
+},
+{
+"w": "and",
+"start": 36.982,
+"end": 37.042
+},
+{
+"w": "they",
+"start": 37.102,
+"end": 37.242
+},
+{
+"w": "came",
+"start": 37.322,
+"end": 37.742
+},
+{
+"w": "in.",
+"start": 38.042,
+"end": 38.122
+},
+{
+"w": "He",
+"start": 38.522,
+"end": 38.602
+},
+{
+"w": "prepared",
+"start": 38.682,
+"end": 39.042
+},
+{
+"w": "a",
+"start": 39.102,
+"end": 39.162
+},
+{
+"w": "feast,",
+"start": 39.202,
+"end": 39.502
+},
+{
+"w": "baked",
+"start": 39.902,
+"end": 40.142
+},
+{
+"w": "unleavened",
+"start": 40.322,
+"end": 41.002
+},
+{
+"w": "bread,",
+"start": 41.102,
+"end": 41.582
+},
+{
+"w": "and",
+"start": 42.902,
+"end": 42.982
+},
+{
+"w": "they",
+"start": 43.042,
+"end": 43.202
+},
+{
+"w": "ate.",
+"start": 43.322,
+"end": 43.522
+},
+{
+"w": "Before",
+"start": 45.262,
+"end": 45.622
+},
+{
+"w": "they",
+"start": 45.662,
+"end": 45.782
+},
+{
+"w": "lay",
+"start": 45.842,
+"end": 46.022
+},
+{
+"w": "down",
+"start": 46.162,
+"end": 46.482
+},
+{
+"w": "to",
+"start": 46.563,
+"end": 46.643
+},
+{
+"w": "sleep,",
+"start": 46.803,
+"end": 47.163
+},
+{
+"w": "men",
+"start": 47.903,
+"end": 48.023
+},
+{
+"w": "of",
+"start": 48.103,
+"end": 48.163
+},
+{
+"w": "Sodom",
+"start": 48.243,
+"end": 48.623
+},
+{
+"w": "surrounded",
+"start": 48.743,
+"end": 49.343
+},
+{
+"w": "the",
+"start": 49.443,
+"end": 49.583
+},
+{
+"w": "house,",
+"start": 49.683,
+"end": 50.143
+},
+{
+"w": "young",
+"start": 50.343,
+"end": 50.543
+},
+{
+"w": "and",
+"start": 50.663,
+"end": 50.723
+},
+{
+"w": "old,",
+"start": 50.943,
+"end": 51.223
+},
+{
+"w": "all",
+"start": 51.443,
+"end": 51.543
+},
+{
+"w": "the",
+"start": 51.603,
+"end": 51.683
+},
+{
+"w": "people",
+"start": 51.763,
+"end": 52.163
+},
+{
+"w": "together.",
+"start": 52.283,
+"end": 52.803
+},
+{
+"w": "They",
+"start": 54.703,
+"end": 54.803
+},
+{
+"w": "called",
+"start": 54.903,
+"end": 55.283
+},
+{
+"w": "to",
+"start": 55.403,
+"end": 55.503
+},
+{
+"w": "Lot:",
+"start": 55.583,
+"end": 55.823
+},
+{
+"w": "\u201cWhere",
+"start": 56.243,
+"end": 56.523
+},
+{
+"w": "are",
+"start": 56.843,
+"end": 56.943
+},
+{
+"w": "the",
+"start": 56.983,
+"end": 57.063
+},
+{
+"w": "men",
+"start": 57.163,
+"end": 57.383
+},
+{
+"w": "who",
+"start": 58.343,
+"end": 58.423
+},
+{
+"w": "came",
+"start": 58.523,
+"end": 58.823
+},
+{
+"w": "to",
+"start": 58.903,
+"end": 58.983
+},
+{
+"w": "your",
+"start": 59.083,
+"end": 59.323
+},
+{
+"w": "house",
+"start": 59.403,
+"end": 59.683
+},
+{
+"w": "tonight?",
+"start": 59.763,
+"end": 60.203
+},
+{
+"w": "Bring",
+"start": 60.443,
+"end": 60.603
+},
+{
+"w": "them",
+"start": 60.663,
+"end": 60.783
+},
+{
+"w": "out",
+"start": 60.943,
+"end": 61.043
+},
+{
+"w": "to",
+"start": 61.143,
+"end": 61.283
+},
+{
+"w": "us;",
+"start": 61.463,
+"end": 61.623
+},
+{
+"w": "we",
+"start": 62.363,
+"end": 62.463
+},
+{
+"w": "want",
+"start": 62.543,
+"end": 62.723
+},
+{
+"w": "to",
+"start": 62.743,
+"end": 62.803
+},
+{
+"w": "lie",
+"start": 62.903,
+"end": 63.503
+},
+{
+"w": "with",
+"start": 63.663,
+"end": 63.783
+},
+{
+"w": "them.\u201d",
+"start": 63.883,
+"end": 64.143
+},
+{
+"w": "Lot",
+"start": 66.1,
+"end": 66.544
+},
+{
+"w": "went",
+"start": 66.624,
+"end": 66.924
+},
+{
+"w": "out",
+"start": 67.064,
+"end": 67.184
+},
+{
+"w": "to",
+"start": 67.244,
+"end": 67.364
+},
+{
+"w": "the",
+"start": 67.464,
+"end": 67.544
+},
+{
+"w": "porch",
+"start": 67.624,
+"end": 68.104
+},
+{
+"w": "and",
+"start": 68.224,
+"end": 68.304
+},
+{
+"w": "shut",
+"start": 68.444,
+"end": 68.664
+},
+{
+"w": "the",
+"start": 68.804,
+"end": 68.904
+},
+{
+"w": "door",
+"start": 69.004,
+"end": 69.424
+},
+{
+"w": "behind",
+"start": 69.544,
+"end": 70.184
+},
+{
+"w": "him.",
+"start": 70.464,
+"end": 70.524
+},
+{
+"w": "He",
+"start": 70.724,
+"end": 70.824
+},
+{
+"w": "said,",
+"start": 70.904,
+"end": 71.104
+},
+{
+"w": "\u201cPlease,",
+"start": 71.184,
+"end": 72.004
+},
+{
+"w": "my",
+"start": 72.144,
+"end": 72.444
+},
+{
+"w": "brothers,",
+"start": 72.584,
+"end": 73.224
+},
+{
+"w": "do",
+"start": 73.684,
+"end": 73.764
+},
+{
+"w": "not",
+"start": 73.884,
+"end": 74.044
+},
+{
+"w": "do",
+"start": 74.204,
+"end": 74.304
+},
+{
+"w": "this",
+"start": 74.424,
+"end": 74.604
+},
+{
+"w": "wicked",
+"start": 74.724,
+"end": 75.104
+},
+{
+"w": "thing.\u201d",
+"start": 75.264,
+"end": 75.504
+},
+{
+"w": "\u201cI",
+"start": 77.444,
+"end": 77.504
+},
+{
+"w": "have",
+"start": 77.584,
+"end": 77.744
+},
+{
+"w": "two",
+"start": 77.844,
+"end": 78.024
+},
+{
+"w": "daughters",
+"start": 78.204,
+"end": 78.844
+},
+{
+"w": "who",
+"start": 78.924,
+"end": 79.024
+},
+{
+"w": "have",
+"start": 79.144,
+"end": 79.344
+},
+{
+"w": "known",
+"start": 79.424,
+"end": 79.664
+},
+{
+"w": "no",
+"start": 79.804,
+"end": 79.944
+},
+{
+"w": "man.",
+"start": 80.124,
+"end": 80.424
+},
+{
+"w": "I\u2019ll",
+"start": 80.504,
+"end": 80.604
+},
+{
+"w": "bring",
+"start": 80.624,
+"end": 80.784
+},
+{
+"w": "them",
+"start": 80.844,
+"end": 80.964
+},
+{
+"w": "out;",
+"start": 81.124,
+"end": 81.264
+},
+{
+"w": "do",
+"start": 81.344,
+"end": 81.484
+},
+{
+"w": "as",
+"start": 81.684,
+"end": 81.784
+},
+{
+"w": "you",
+"start": 81.884,
+"end": 82.024
+},
+{
+"w": "please.",
+"start": 82.164,
+"end": 82.684
+},
+{
+"w": "Only",
+"start": 82.824,
+"end": 83.024
+},
+{
+"w": "do",
+"start": 83.084,
+"end": 83.184
+},
+{
+"w": "no",
+"start": 83.284,
+"end": 83.484
+},
+{
+"w": "harm",
+"start": 83.604,
+"end": 83.885
+},
+{
+"w": "to",
+"start": 83.965,
+"end": 84.065
+},
+{
+"w": "these",
+"start": 84.145,
+"end": 84.345
+},
+{
+"w": "men,",
+"start": 84.485,
+"end": 84.725
+},
+{
+"w": "who",
+"start": 84.985,
+"end": 85.085
+},
+{
+"w": "came",
+"start": 85.165,
+"end": 85.445
+},
+{
+"w": "beneath",
+"start": 85.525,
+"end": 85.905
+},
+{
+"w": "my",
+"start": 86.045,
+"end": 86.205
+},
+{
+"w": "roof",
+"start": 86.385,
+"end": 86.585
+},
+{
+"w": "for",
+"start": 86.725,
+"end": 86.865
+},
+{
+"w": "shelter.\u201d",
+"start": 87.045,
+"end": 87.585
+},
+{
+"w": "\u201cStand",
+"start": 88.225,
+"end": 88.585
+},
+{
+"w": "back!",
+"start": 88.685,
+"end": 88.905
+},
+{
+"w": "You",
+"start": 88.965,
+"end": 89.085
+},
+{
+"w": "came",
+"start": 89.165,
+"end": 89.805
+},
+{
+"w": "here",
+"start": 89.845,
+"end": 89.945
+},
+{
+"w": "as",
+"start": 90.105,
+"end": 90.165
+},
+{
+"w": "a",
+"start": 90.265,
+"end": 90.325
+},
+{
+"w": "stranger,",
+"start": 90.425,
+"end": 91.125
+},
+{
+"w": "and",
+"start": 91.305,
+"end": 91.425
+},
+{
+"w": "now",
+"start": 91.485,
+"end": 91.605
+},
+{
+"w": "you",
+"start": 91.705,
+"end": 91.785
+},
+{
+"w": "judge",
+"start": 91.945,
+"end": 92.225
+},
+{
+"w": "us?",
+"start": 92.425,
+"end": 92.485
+},
+{
+"w": "We\u2019ll",
+"start": 92.965,
+"end": 93.205
+},
+{
+"w": "harm",
+"start": 93.305,
+"end": 93.785
+},
+{
+"w": "you",
+"start": 93.885,
+"end": 94.005
+},
+{
+"w": "more",
+"start": 94.245,
+"end": 94.545
+},
+{
+"w": "than",
+"start": 94.585,
+"end": 94.685
+},
+{
+"w": "them.\u201d",
+"start": 94.745,
+"end": 95.005
+},
+{
+"w": "They",
+"start": 95.765,
+"end": 95.865
+},
+{
+"w": "pressed",
+"start": 95.945,
+"end": 96.205
+},
+{
+"w": "Lot",
+"start": 96.285,
+"end": 96.545
+},
+{
+"w": "hard",
+"start": 96.625,
+"end": 97.025
+},
+{
+"w": "and",
+"start": 97.225,
+"end": 97.285
+},
+{
+"w": "drew",
+"start": 97.365,
+"end": 97.525
+},
+{
+"w": "near",
+"start": 97.705,
+"end": 98.045
+},
+{
+"w": "to",
+"start": 98.205,
+"end": 98.265
+},
+{
+"w": "break",
+"start": 98.365,
+"end": 98.605
+},
+{
+"w": "the",
+"start": 98.745,
+"end": 98.805
+},
+{
+"w": "door.",
+"start": 98.885,
+"end": 99.185
+},
+{
+"w": "The",
+"start": 100.285,
+"end": 100.365
+},
+{
+"w": "men",
+"start": 100.465,
+"end": 100.645
+},
+{
+"w": "reached",
+"start": 100.825,
+"end": 101.125
+},
+{
+"w": "out,",
+"start": 101.265,
+"end": 101.405
+},
+{
+"w": "pulled",
+"start": 101.525,
+"end": 101.745
+},
+{
+"w": "Lot",
+"start": 101.845,
+"end": 102.085
+},
+{
+"w": "inside,",
+"start": 102.125,
+"end": 102.846
+},
+{
+"w": "and",
+"start": 102.966,
+"end": 103.046
+},
+{
+"w": "shut",
+"start": 104.566,
+"end": 104.746
+},
+{
+"w": "the",
+"start": 104.966,
+"end": 105.046
+},
+{
+"w": "door.",
+"start": 105.146,
+"end": 105.266
+},
+{
+"w": "They",
+"start": 110.486,
+"end": 110.666
+},
+{
+"w": "struck",
+"start": 110.766,
+"end": 111.066
+},
+{
+"w": "the",
+"start": 111.206,
+"end": 111.286
+},
+{
+"w": "men",
+"start": 111.406,
+"end": 111.686
+},
+{
+"w": "at",
+"start": 111.766,
+"end": 111.826
+},
+{
+"w": "the",
+"start": 111.906,
+"end": 111.986
+},
+{
+"w": "doorway",
+"start": 112.086,
+"end": 112.546
+},
+{
+"w": "blind,",
+"start": 112.746,
+"end": 113.366
+},
+{
+"w": "small",
+"start": 113.526,
+"end": 113.946
+},
+{
+"w": "and",
+"start": 114.006,
+"end": 114.086
+},
+{
+"w": "great;",
+"start": 114.146,
+"end": 114.506
+},
+{
+"w": "they",
+"start": 114.806,
+"end": 114.926
+},
+{
+"w": "wore",
+"start": 115.006,
+"end": 115.186
+},
+{
+"w": "themselves",
+"start": 115.226,
+"end": 115.866
+},
+{
+"w": "out",
+"start": 116.066,
+"end": 116.226
+},
+{
+"w": "trying",
+"start": 116.366,
+"end": 116.726
+},
+{
+"w": "to",
+"start": 116.746,
+"end": 116.806
+},
+{
+"w": "find",
+"start": 116.886,
+"end": 117.386
+},
+{
+"w": "the",
+"start": 117.446,
+"end": 117.506
+},
+{
+"w": "door.",
+"start": 117.606,
+"end": 119.366
+},
+{
+"w": "The",
+"start": 120.686,
+"end": 120.786
+},
+{
+"w": "men",
+"start": 120.886,
+"end": 121.047
+},
+{
+"w": "said",
+"start": 121.207,
+"end": 121.447
+},
+{
+"w": "to",
+"start": 121.547,
+"end": 121.667
+},
+{
+"w": "Lot,",
+"start": 121.767,
+"end": 121.987
+},
+{
+"w": "\u201cDo",
+"start": 122.087,
+"end": 122.187
+},
+{
+"w": "you",
+"start": 122.287,
+"end": 122.347
+},
+{
+"w": "have",
+"start": 122.427,
+"end": 122.927
+},
+{
+"w": "here",
+"start": 123.047,
+"end": 123.167
+},
+{
+"w": "sons-in-law,",
+"start": 123.287,
+"end": 124.067
+},
+{
+"w": "sons,",
+"start": 124.307,
+"end": 124.767
+},
+{
+"w": "daughters,",
+"start": 124.847,
+"end": 125.407
+},
+{
+"w": "or",
+"start": 125.667,
+"end": 125.727
+},
+{
+"w": "any",
+"start": 125.807,
+"end": 126.007
+},
+{
+"w": "other",
+"start": 126.147,
+"end": 126.367
+},
+{
+"w": "friend",
+"start": 126.507,
+"end": 127.107
+},
+{
+"w": "in",
+"start": 127.167,
+"end": 127.227
+},
+{
+"w": "the",
+"start": 127.247,
+"end": 127.327
+},
+{
+"w": "city?",
+"start": 127.407,
+"end": 127.927
+},
+{
+"w": "Bring",
+"start": 129.147,
+"end": 129.307
+},
+{
+"w": "them",
+"start": 129.367,
+"end": 129.467
+},
+{
+"w": "out",
+"start": 129.607,
+"end": 129.707
+},
+{
+"w": "of",
+"start": 129.767,
+"end": 129.827
+},
+{
+"w": "this",
+"start": 129.867,
+"end": 130.027
+},
+{
+"w": "place.\u201d",
+"start": 130.167,
+"end": 130.587
+},
+{
+"w": "\u201cWe",
+"start": 131.727,
+"end": 131.847
+},
+{
+"w": "are",
+"start": 131.987,
+"end": 132.107
+},
+{
+"w": "about",
+"start": 132.187,
+"end": 132.487
+},
+{
+"w": "to",
+"start": 132.587,
+"end": 132.687
+},
+{
+"w": "destroy",
+"start": 132.747,
+"end": 133.307
+},
+{
+"w": "it.",
+"start": 133.467,
+"end": 133.527
+},
+{
+"w": "Its",
+"start": 134.167,
+"end": 134.267
+},
+{
+"w": "outcry",
+"start": 134.407,
+"end": 134.967
+},
+{
+"w": "has",
+"start": 135.407,
+"end": 135.527
+},
+{
+"w": "risen",
+"start": 135.627,
+"end": 136.067
+},
+{
+"w": "before",
+"start": 136.227,
+"end": 136.687
+},
+{
+"w": "the",
+"start": 136.747,
+"end": 136.827
+},
+{
+"w": "Lord;",
+"start": 136.927,
+"end": 137.247
+},
+{
+"w": "the",
+"start": 137.287,
+"end": 137.367
+},
+{
+"w": "Lord",
+"start": 137.447,
+"end": 137.647
+},
+{
+"w": "sent",
+"start": 137.767,
+"end": 137.967
+},
+{
+"w": "us",
+"start": 138.067,
+"end": 138.147
+},
+{
+"w": "to",
+"start": 138.467,
+"end": 138.587
+},
+{
+"w": "destroy",
+"start": 138.647,
+"end": 139.648
+},
+{
+"w": "it.\u201d",
+"start": 140.108,
+"end": 140.188
+},
+{
+"w": "Lot",
+"start": 141.348,
+"end": 143.808
+},
+{
+"w": "went",
+"start": 144.668,
+"end": 145.148
+},
+{
+"w": "to",
+"start": 145.208,
+"end": 145.348
+},
+{
+"w": "his",
+"start": 145.548,
+"end": 145.688
+},
+{
+"w": "sons-in-law,",
+"start": 145.828,
+"end": 146.828
+},
+{
+"w": "who",
+"start": 146.928,
+"end": 147.008
+},
+{
+"w": "had",
+"start": 147.088,
+"end": 147.308
+},
+{
+"w": "married",
+"start": 147.428,
+"end": 148.268
+},
+{
+"w": "his",
+"start": 148.348,
+"end": 148.508
+},
+{
+"w": "daughters:",
+"start": 148.628,
+"end": 149.188
+},
+{
+"w": "\u201cGet",
+"start": 149.508,
+"end": 149.668
+},
+{
+"w": "up,",
+"start": 149.828,
+"end": 149.928
+},
+{
+"w": "leave",
+"start": 150.168,
+"end": 150.468
+},
+{
+"w": "this",
+"start": 150.548,
+"end": 150.728
+},
+{
+"w": "place!",
+"start": 150.828,
+"end": 151.328
+},
+{
+"w": "The",
+"start": 152.088,
+"end": 152.168
+},
+{
+"w": "Lord",
+"start": 152.268,
+"end": 152.588
+},
+{
+"w": "will",
+"start": 152.648,
+"end": 152.788
+},
+{
+"w": "destroy",
+"start": 152.828,
+"end": 153.448
+},
+{
+"w": "the",
+"start": 153.568,
+"end": 153.648
+},
+{
+"w": "city.\u201d",
+"start": 153.828,
+"end": 154.228
+},
+{
+"w": "But",
+"start": 155.188,
+"end": 155.268
+},
+{
+"w": "they",
+"start": 155.348,
+"end": 155.468
+},
+{
+"w": "thought",
+"start": 155.548,
+"end": 155.868
+},
+{
+"w": "he",
+"start": 155.928,
+"end": 155.988
+},
+{
+"w": "was",
+"start": 156.048,
+"end": 156.148
+},
+{
+"w": "speaking",
+"start": 156.288,
+"end": 156.768
+},
+{
+"w": "nonsense.",
+"start": 156.888,
+"end": 157.508
+},
+{
+"w": "At",
+"start": 159.389,
+"end": 159.449
+},
+{
+"w": "dawn",
+"start": 159.509,
+"end": 159.849
+},
+{
+"w": "the",
+"start": 160.029,
+"end": 160.129
+},
+{
+"w": "angels",
+"start": 160.269,
+"end": 160.549
+},
+{
+"w": "urged",
+"start": 160.649,
+"end": 160.849
+},
+{
+"w": "Lot:",
+"start": 160.949,
+"end": 161.189
+},
+{
+"w": "\u201cGet",
+"start": 161.589,
+"end": 161.769
+},
+{
+"w": "up!",
+"start": 161.909,
+"end": 161.969
+},
+{
+"w": "Take",
+"start": 162.269,
+"end": 162.449
+},
+{
+"w": "your",
+"start": 162.489,
+"end": 162.609
+},
+{
+"w": "wife",
+"start": 162.669,
+"end": 162.929
+},
+{
+"w": "and",
+"start": 163.049,
+"end": 163.129
+},
+{
+"w": "your",
+"start": 163.189,
+"end": 163.349
+},
+{
+"w": "two",
+"start": 163.489,
+"end": 163.669
+},
+{
+"w": "daughters.",
+"start": 163.829,
+"end": 164.289
+},
+{
+"w": "Leave,",
+"start": 164.409,
+"end": 164.729
+},
+{
+"w": "or",
+"start": 165.129,
+"end": 165.189
+},
+{
+"w": "the",
+"start": 165.249,
+"end": 165.329
+},
+{
+"w": "city\u2019s",
+"start": 165.409,
+"end": 165.809
+},
+{
+"w": "guilt",
+"start": 165.949,
+"end": 166.189
+},
+{
+"w": "will",
+"start": 166.289,
+"end": 166.489
+},
+{
+"w": "sweep",
+"start": 166.589,
+"end": 166.869
+},
+{
+"w": "you",
+"start": 166.969,
+"end": 167.229
+},
+{
+"w": "away.\u201d",
+"start": 167.989,
+"end": 168.389
+},
+{
+"w": "They",
+"start": 171.369,
+"end": 171.509
+},
+{
+"w": "were",
+"start": 171.549,
+"end": 171.669
+},
+{
+"w": "troubled.",
+"start": 171.709,
+"end": 172.089
+},
+{
+"w": "The",
+"start": 172.129,
+"end": 172.249
+},
+{
+"w": "angels",
+"start": 172.429,
+"end": 172.989
+},
+{
+"w": "took",
+"start": 173.129,
+"end": 173.309
+},
+{
+"w": "his",
+"start": 173.389,
+"end": 173.569
+},
+{
+"w": "hand,",
+"start": 173.649,
+"end": 174.129
+},
+{
+"w": "his",
+"start": 174.229,
+"end": 174.329
+},
+{
+"w": "wife\u2019s",
+"start": 174.409,
+"end": 174.689
+},
+{
+"w": "hand,",
+"start": 174.729,
+"end": 175.189
+},
+{
+"w": "and",
+"start": 175.329,
+"end": 175.389
+},
+{
+"w": "the",
+"start": 175.429,
+"end": 175.549
+},
+{
+"w": "hands",
+"start": 175.609,
+"end": 176.109
+},
+{
+"w": "of",
+"start": 176.209,
+"end": 176.269
+},
+{
+"w": "his",
+"start": 176.309,
+"end": 176.429
+},
+{
+"w": "two",
+"start": 176.489,
+"end": 176.649
+},
+{
+"w": "daughters,",
+"start": 176.809,
+"end": 177.41
+},
+{
+"w": "because",
+"start": 177.53,
+"end": 177.81
+},
+{
+"w": "the",
+"start": 177.87,
+"end": 177.95
+},
+{
+"w": "Lord",
+"start": 178.03,
+"end": 178.45
+},
+{
+"w": "spared",
+"start": 178.63,
+"end": 179.09
+},
+{
+"w": "him.",
+"start": 179.15,
+"end": 179.29
+},
+{
+"w": "When",
+"start": 179.79,
+"end": 179.91
+},
+{
+"w": "they",
+"start": 179.97,
+"end": 180.07
+},
+{
+"w": "brought",
+"start": 180.15,
+"end": 180.39
+},
+{
+"w": "them",
+"start": 180.51,
+"end": 180.61
+},
+{
+"w": "out,",
+"start": 180.81,
+"end": 180.93
+},
+{
+"w": "they",
+"start": 181.05,
+"end": 181.19
+},
+{
+"w": "said,",
+"start": 181.33,
+"end": 181.59
+},
+{
+"w": "\u201cSave",
+"start": 181.86,
+"end": 182.57
+},
+{
+"w": "your",
+"start": 182.63,
+"end": 182.87
+},
+{
+"w": "life!",
+"start": 182.97,
+"end": 183.31
+},
+{
+"w": "Don\u2019t",
+"start": 183.59,
+"end": 183.91
+},
+{
+"w": "look",
+"start": 183.99,
+"end": 184.17
+},
+{
+"w": "back;",
+"start": 184.35,
+"end": 184.63
+},
+{
+"w": "don\u2019t",
+"start": 184.75,
+"end": 185.39
+},
+{
+"w": "stop",
+"start": 185.47,
+"end": 185.67
+},
+{
+"w": "anywhere",
+"start": 185.87,
+"end": 186.43
+},
+{
+"w": "in",
+"start": 186.51,
+"end": 186.57
+},
+{
+"w": "the",
+"start": 186.61,
+"end": 186.67
+},
+{
+"w": "plain.",
+"start": 186.75,
+"end": 187.17
+},
+{
+"w": "Escape",
+"start": 187.65,
+"end": 188.07
+},
+{
+"w": "to",
+"start": 188.15,
+"end": 188.27
+},
+{
+"w": "the",
+"start": 188.35,
+"end": 188.45
+},
+{
+"w": "mountain,",
+"start": 188.53,
+"end": 189.13
+},
+{
+"w": "or",
+"start": 190.81,
+"end": 190.87
+},
+{
+"w": "you\u2019ll",
+"start": 190.91,
+"end": 191.13
+},
+{
+"w": "be",
+"start": 191.17,
+"end": 191.25
+},
+{
+"w": "swept",
+"start": 191.39,
+"end": 191.73
+},
+{
+"w": "away.\u201d",
+"start": 191.91,
+"end": 192.73
+},
+{
+"w": "Lot",
+"start": 194.03,
+"end": 194.29
+},
+{
+"w": "said",
+"start": 194.41,
+"end": 194.57
+},
+{
+"w": "to",
+"start": 194.63,
+"end": 194.69
+},
+{
+"w": "them,",
+"start": 194.75,
+"end": 194.93
+},
+{
+"w": "\u201cPlease,",
+"start": 195.43,
+"end": 196.351
+},
+{
+"w": "my",
+"start": 196.531,
+"end": 196.991
+},
+{
+"w": "lord,\u201d",
+"start": 197.251,
+"end": 197.591
+},
+{
+"w": "\u201cYour",
+"start": 198.711,
+"end": 198.851
+},
+{
+"w": "servant",
+"start": 198.951,
+"end": 199.331
+},
+{
+"w": "has",
+"start": 199.391,
+"end": 199.511
+},
+{
+"w": "found",
+"start": 199.631,
+"end": 199.931
+},
+{
+"w": "mercy",
+"start": 200.051,
+"end": 200.831
+},
+{
+"w": "with",
+"start": 201.391,
+"end": 201.551
+},
+{
+"w": "you.",
+"start": 201.631,
+"end": 201.791
+},
+{
+"w": "You",
+"start": 202.671,
+"end": 202.751
+},
+{
+"w": "have",
+"start": 202.811,
+"end": 202.931
+},
+{
+"w": "shown",
+"start": 203.011,
+"end": 203.311
+},
+{
+"w": "your",
+"start": 203.391,
+"end": 203.531
+},
+{
+"w": "great",
+"start": 203.571,
+"end": 203.811
+},
+{
+"w": "righteousness",
+"start": 203.911,
+"end": 204.611
+},
+{
+"w": "toward",
+"start": 204.731,
+"end": 205.051
+},
+{
+"w": "me",
+"start": 205.171,
+"end": 205.271
+},
+{
+"w": "so",
+"start": 205.431,
+"end": 205.551
+},
+{
+"w": "that",
+"start": 205.651,
+"end": 205.751
+},
+{
+"w": "my",
+"start": 205.831,
+"end": 206.071
+},
+{
+"w": "life",
+"start": 206.311,
+"end": 206.711
+},
+{
+"w": "may",
+"start": 206.831,
+"end": 207.011
+},
+{
+"w": "be",
+"start": 207.091,
+"end": 207.171
+},
+{
+"w": "spared.",
+"start": 207.271,
+"end": 207.831
+},
+{
+"w": "But",
+"start": 207.891,
+"end": 208.051
+},
+{
+"w": "I",
+"start": 208.211,
+"end": 208.271
+},
+{
+"w": "cannot",
+"start": 208.371,
+"end": 208.891
+},
+{
+"w": "reach",
+"start": 209.091,
+"end": 209.351
+},
+{
+"w": "the",
+"start": 209.451,
+"end": 209.551
+},
+{
+"w": "mountain;",
+"start": 209.651,
+"end": 210.191
+},
+{
+"w": "disaster",
+"start": 210.691,
+"end": 211.311
+},
+{
+"w": "may",
+"start": 211.391,
+"end": 211.571
+},
+{
+"w": "overtake",
+"start": 211.671,
+"end": 212.331
+},
+{
+"w": "me,",
+"start": 212.431,
+"end": 212.571
+},
+{
+"w": "and",
+"start": 213.511,
+"end": 213.591
+},
+{
+"w": "I",
+"start": 213.751,
+"end": 213.811
+},
+{
+"w": "will",
+"start": 213.871,
+"end": 214.071
+},
+{
+"w": "die.\u201d",
+"start": 214.152,
+"end": 214.552
+},
+{
+"w": "\u201cLook,",
+"start": 215.652,
+"end": 215.832
+},
+{
+"w": "that",
+"start": 216.192,
+"end": 216.312
+},
+{
+"w": "city",
+"start": 216.392,
+"end": 216.692
+},
+{
+"w": "is",
+"start": 216.772,
+"end": 216.832
+},
+{
+"w": "near",
+"start": 216.932,
+"end": 217.292
+},
+{
+"w": "enough",
+"start": 217.352,
+"end": 217.572
+},
+{
+"w": "to",
+"start": 217.612,
+"end": 217.672
+},
+{
+"w": "flee",
+"start": 217.772,
+"end": 218.012
+},
+{
+"w": "to,",
+"start": 218.112,
+"end": 218.252
+},
+{
+"w": "and",
+"start": 218.772,
+"end": 218.832
+},
+{
+"w": "it",
+"start": 218.912,
+"end": 218.972
+},
+{
+"w": "is",
+"start": 219.012,
+"end": 219.072
+},
+{
+"w": "small.",
+"start": 219.152,
+"end": 219.472
+},
+{
+"w": "There",
+"start": 219.552,
+"end": 219.712
+},
+{
+"w": "I",
+"start": 219.772,
+"end": 219.832
+},
+{
+"w": "may",
+"start": 219.892,
+"end": 220.012
+},
+{
+"w": "be",
+"start": 220.072,
+"end": 220.152
+},
+{
+"w": "kept",
+"start": 220.212,
+"end": 220.432
+},
+{
+"w": "safe;",
+"start": 220.552,
+"end": 220.872
+},
+{
+"w": "is",
+"start": 221.672,
+"end": 221.732
+},
+{
+"w": "it",
+"start": 221.832,
+"end": 221.892
+},
+{
+"w": "not",
+"start": 221.972,
+"end": 222.172
+},
+{
+"w": "a",
+"start": 222.212,
+"end": 222.272
+},
+{
+"w": "little",
+"start": 222.332,
+"end": 222.532
+},
+{
+"w": "place?",
+"start": 222.652,
+"end": 223.092
+},
+{
+"w": "Because",
+"start": 223.532,
+"end": 223.872
+},
+{
+"w": "of",
+"start": 223.932,
+"end": 223.992
+},
+{
+"w": "you,",
+"start": 224.052,
+"end": 224.272
+},
+{
+"w": "my",
+"start": 224.712,
+"end": 224.932
+},
+{
+"w": "life",
+"start": 225.092,
+"end": 225.752
+},
+{
+"w": "will",
+"start": 225.872,
+"end": 226.192
+},
+{
+"w": "be",
+"start": 226.312,
+"end": 226.412
+},
+{
+"w": "spared.\u201d",
+"start": 226.552,
+"end": 227.152
+},
+{
+"w": "He",
+"start": 227.192,
+"end": 227.252
+},
+{
+"w": "said,",
+"start": 227.332,
+"end": 227.552
+},
+{
+"w": "\u201cI",
+"start": 227.732,
+"end": 227.792
+},
+{
+"w": "will",
+"start": 227.872,
+"end": 228.072
+},
+{
+"w": "grant",
+"start": 228.172,
+"end": 228.452
+},
+{
+"w": "this",
+"start": 228.572,
+"end": 228.752
+},
+{
+"w": "too:",
+"start": 228.872,
+"end": 229.072
+},
+{
+"w": "I",
+"start": 229.832,
+"end": 229.892
+},
+{
+"w": "will",
+"start": 229.972,
+"end": 230.132
+},
+{
+"w": "not",
+"start": 230.312,
+"end": 230.512
+},
+{
+"w": "destroy",
+"start": 230.612,
+"end": 231.092
+},
+{
+"w": "the",
+"start": 231.172,
+"end": 231.232
+},
+{
+"w": "city",
+"start": 231.332,
+"end": 231.612
+},
+{
+"w": "you",
+"start": 231.712,
+"end": 231.792
+},
+{
+"w": "have",
+"start": 231.872,
+"end": 232.092
+},
+{
+"w": "named.\u201d",
+"start": 232.132,
+"end": 232.592
+},
+{
+"w": "\u201cHurry",
+"start": 232.672,
+"end": 232.973
+},
+{
+"w": "there;",
+"start": 233.073,
+"end": 233.433
+},
+{
+"w": "I",
+"start": 233.773,
+"end": 233.833
+},
+{
+"w": "can",
+"start": 233.933,
+"end": 234.033
+},
+{
+"w": "do",
+"start": 234.093,
+"end": 234.233
+},
+{
+"w": "nothing",
+"start": 234.433,
+"end": 235.033
+},
+{
+"w": "until",
+"start": 235.673,
+"end": 235.953
+},
+{
+"w": "you",
+"start": 236.093,
+"end": 236.193
+},
+{
+"w": "arrive.\u201d",
+"start": 236.233,
+"end": 237.393
+},
+{
+"w": "So",
+"start": 237.493,
+"end": 237.613
+},
+{
+"w": "the",
+"start": 237.713,
+"end": 237.773
+},
+{
+"w": "city",
+"start": 237.873,
+"end": 238.173
+},
+{
+"w": "was",
+"start": 238.253,
+"end": 238.373
+},
+{
+"w": "called",
+"start": 238.513,
+"end": 238.993
+},
+{
+"w": "Segor.",
+"start": 239.093,
+"end": 239.593
+},
+{
+"w": "The",
+"start": 240.433,
+"end": 240.493
+},
+{
+"w": "sun",
+"start": 240.613,
+"end": 240.793
+},
+{
+"w": "had",
+"start": 240.853,
+"end": 240.933
+},
+{
+"w": "risen",
+"start": 241.013,
+"end": 241.273
+},
+{
+"w": "over",
+"start": 241.433,
+"end": 241.613
+},
+{
+"w": "the",
+"start": 241.693,
+"end": 241.773
+},
+{
+"w": "land",
+"start": 241.833,
+"end": 242.293
+},
+{
+"w": "when",
+"start": 242.393,
+"end": 242.553
+},
+{
+"w": "Lot",
+"start": 242.713,
+"end": 243.073
+},
+{
+"w": "entered",
+"start": 243.193,
+"end": 243.793
+},
+{
+"w": "Segor.",
+"start": 243.893,
+"end": 244.333
+},
+{
+"w": "Then",
+"start": 244.433,
+"end": 244.533
+},
+{
+"w": "the",
+"start": 244.613,
+"end": 244.693
+},
+{
+"w": "Lord",
+"start": 244.753,
+"end": 245.073
+},
+{
+"w": "rained",
+"start": 245.133,
+"end": 245.353
+},
+{
+"w": "fire",
+"start": 245.493,
+"end": 245.793
+},
+{
+"w": "and",
+"start": 245.853,
+"end": 245.933
+},
+{
+"w": "brimstone",
+"start": 245.993,
+"end": 246.653
+},
+{
+"w": "on",
+"start": 246.693,
+"end": 246.753
+},
+{
+"w": "Sodom",
+"start": 246.853,
+"end": 247.173
+},
+{
+"w": "and",
+"start": 247.273,
+"end": 247.333
+},
+{
+"w": "Gomorrha,",
+"start": 247.393,
+"end": 247.873
+},
+{
+"w": "from",
+"start": 247.913,
+"end": 248.013
+},
+{
+"w": "the",
+"start": 248.073,
+"end": 248.153
+},
+{
+"w": "Lord",
+"start": 248.253,
+"end": 248.593
+},
+{
+"w": "out",
+"start": 248.713,
+"end": 248.773
+},
+{
+"w": "of",
+"start": 248.833,
+"end": 248.893
+},
+{
+"w": "heaven.",
+"start": 248.933,
+"end": 249.253
+},
+{
+"w": "He",
+"start": 249.773,
+"end": 249.893
+},
+{
+"w": "overthrew",
+"start": 250.013,
+"end": 250.473
+},
+{
+"w": "those",
+"start": 250.673,
+"end": 250.873
+},
+{
+"w": "cities,",
+"start": 251.033,
+"end": 251.474
+},
+{
+"w": "the",
+"start": 251.534,
+"end": 251.594
+},
+{
+"w": "whole",
+"start": 251.654,
+"end": 251.914
+},
+{
+"w": "plain,",
+"start": 252.014,
+"end": 252.334
+},
+{
+"w": "all",
+"start": 252.414,
+"end": 252.694
+},
+{
+"w": "who",
+"start": 252.734,
+"end": 252.834
+},
+{
+"w": "lived",
+"start": 252.934,
+"end": 253.154
+},
+{
+"w": "there,",
+"start": 253.254,
+"end": 253.594
+},
+{
+"w": "and",
+"start": 253.674,
+"end": 253.734
+},
+{
+"w": "every",
+"start": 253.834,
+"end": 254.014
+},
+{
+"w": "plant",
+"start": 254.114,
+"end": 254.374
+},
+{
+"w": "growing",
+"start": 254.454,
+"end": 254.754
+},
+{
+"w": "from",
+"start": 254.814,
+"end": 254.934
+},
+{
+"w": "the",
+"start": 254.974,
+"end": 255.034
+},
+{
+"w": "ground.",
+"start": 255.134,
+"end": 255.654
+},
+{
+"w": "Lot\u2019s",
+"start": 255.754,
+"end": 256.034
+},
+{
+"w": "wife",
+"start": 256.114,
+"end": 256.534
+},
+{
+"w": "looked",
+"start": 256.674,
+"end": 256.934
+},
+{
+"w": "back,",
+"start": 257.034,
+"end": 257.274
+},
+{
+"w": "and",
+"start": 257.954,
+"end": 258.034
+},
+{
+"w": "became",
+"start": 258.094,
+"end": 258.434
+},
+{
+"w": "a",
+"start": 258.514,
+"end": 258.574
+},
+{
+"w": "pillar",
+"start": 258.614,
+"end": 258.934
+},
+{
+"w": "of",
+"start": 259.674,
+"end": 259.734
+},
+{
+"w": "salt.",
+"start": 259.914,
+"end": 260.214
+},
+{
+"w": "Early",
+"start": 261.814,
+"end": 262.054
+},
+{
+"w": "in",
+"start": 262.134,
+"end": 262.194
+},
+{
+"w": "the",
+"start": 262.274,
+"end": 262.374
+},
+{
+"w": "morning",
+"start": 262.474,
+"end": 262.794
+},
+{
+"w": "Abraam",
+"start": 262.994,
+"end": 263.394
+},
+{
+"w": "went",
+"start": 263.514,
+"end": 263.754
+},
+{
+"w": "to",
+"start": 263.874,
+"end": 263.974
+},
+{
+"w": "the",
+"start": 264.034,
+"end": 264.094
+},
+{
+"w": "place",
+"start": 264.194,
+"end": 264.454
+},
+{
+"w": "where",
+"start": 264.574,
+"end": 264.754
+},
+{
+"w": "he",
+"start": 264.834,
+"end": 264.934
+},
+{
+"w": "had",
+"start": 265.094,
+"end": 265.234
+},
+{
+"w": "stood",
+"start": 265.354,
+"end": 265.654
+},
+{
+"w": "before",
+"start": 265.954,
+"end": 266.434
+},
+{
+"w": "the",
+"start": 266.534,
+"end": 266.614
+},
+{
+"w": "Lord.",
+"start": 266.674,
+"end": 267.034
+},
+{
+"w": "He",
+"start": 267.574,
+"end": 267.654
+},
+{
+"w": "looked",
+"start": 267.714,
+"end": 267.934
+},
+{
+"w": "toward",
+"start": 268.054,
+"end": 268.294
+},
+{
+"w": "Sodom",
+"start": 268.394,
+"end": 268.754
+},
+{
+"w": "and",
+"start": 268.834,
+"end": 268.914
+},
+{
+"w": "Gomorrha,",
+"start": 268.974,
+"end": 269.414
+},
+{
+"w": "toward",
+"start": 269.674,
+"end": 270.055
+},
+{
+"w": "all",
+"start": 270.395,
+"end": 270.535
+},
+{
+"w": "the",
+"start": 270.615,
+"end": 270.715
+},
+{
+"w": "surrounding",
+"start": 270.855,
+"end": 271.615
+},
+{
+"w": "land.",
+"start": 271.755,
+"end": 272.095
+},
+{
+"w": "A",
+"start": 272.155,
+"end": 272.215
+},
+{
+"w": "flame",
+"start": 272.275,
+"end": 272.555
+},
+{
+"w": "rose",
+"start": 272.635,
+"end": 272.915
+},
+{
+"w": "from",
+"start": 272.995,
+"end": 273.115
+},
+{
+"w": "the",
+"start": 273.215,
+"end": 273.295
+},
+{
+"w": "earth,",
+"start": 273.415,
+"end": 273.595
+},
+{
+"w": "smoke",
+"start": 273.975,
+"end": 274.275
+},
+{
+"w": "like",
+"start": 274.375,
+"end": 274.515
+},
+{
+"w": "a",
+"start": 274.595,
+"end": 274.655
+},
+{
+"w": "furnace.",
+"start": 274.735,
+"end": 275.115
+},
+{
+"w": "When",
+"start": 275.215,
+"end": 275.335
+},
+{
+"w": "God",
+"start": 275.455,
+"end": 275.735
+},
+{
+"w": "destroyed",
+"start": 275.795,
+"end": 276.275
+},
+{
+"w": "the",
+"start": 276.335,
+"end": 276.415
+},
+{
+"w": "cities",
+"start": 276.495,
+"end": 276.855
+},
+{
+"w": "of",
+"start": 276.955,
+"end": 277.015
+},
+{
+"w": "the",
+"start": 277.055,
+"end": 277.135
+},
+{
+"w": "plain,",
+"start": 277.195,
+"end": 277.615
+},
+{
+"w": "God",
+"start": 277.755,
+"end": 278.055
+},
+{
+"w": "remembered",
+"start": 278.115,
+"end": 278.635
+},
+{
+"w": "Abraam",
+"start": 278.735,
+"end": 279.095
+},
+{
+"w": "and",
+"start": 279.175,
+"end": 279.235
+},
+{
+"w": "brought",
+"start": 279.315,
+"end": 279.555
+},
+{
+"w": "Lot",
+"start": 279.635,
+"end": 279.835
+},
+{
+"w": "out",
+"start": 279.935,
+"end": 280.015
+},
+{
+"w": "of",
+"start": 280.055,
+"end": 280.115
+},
+{
+"w": "the",
+"start": 280.175,
+"end": 280.235
+},
+{
+"w": "ruin,",
+"start": 280.355,
+"end": 280.615
+},
+{
+"w": "from",
+"start": 280.695,
+"end": 280.795
+},
+{
+"w": "the",
+"start": 280.855,
+"end": 280.935
+},
+{
+"w": "cities",
+"start": 281.035,
+"end": 281.375
+},
+{
+"w": "where",
+"start": 281.435,
+"end": 281.695
+},
+{
+"w": "he",
+"start": 281.795,
+"end": 281.875
+},
+{
+"w": "had",
+"start": 281.955,
+"end": 282.155
+},
+{
+"w": "lived.",
+"start": 282.275,
+"end": 282.635
+},
+{
+"w": "Lot",
+"start": 283.115,
+"end": 283.315
+},
+{
+"w": "left",
+"start": 283.455,
+"end": 283.675
+},
+{
+"w": "Segor",
+"start": 283.815,
+"end": 284.315
+},
+{
+"w": "and",
+"start": 284.395,
+"end": 284.475
+},
+{
+"w": "lived",
+"start": 284.555,
+"end": 284.815
+},
+{
+"w": "in",
+"start": 284.935,
+"end": 284.995
+},
+{
+"w": "the",
+"start": 285.055,
+"end": 285.195
+},
+{
+"w": "mountain",
+"start": 285.255,
+"end": 285.695
+},
+{
+"w": "with",
+"start": 285.755,
+"end": 285.855
+},
+{
+"w": "his",
+"start": 285.935,
+"end": 286.055
+},
+{
+"w": "two",
+"start": 286.115,
+"end": 286.255
+},
+{
+"w": "daughters.",
+"start": 286.455,
+"end": 286.995
+},
+{
+"w": "He",
+"start": 287.015,
+"end": 287.075
+},
+{
+"w": "feared",
+"start": 287.175,
+"end": 287.455
+},
+{
+"w": "to",
+"start": 287.495,
+"end": 287.555
+},
+{
+"w": "stay",
+"start": 287.655,
+"end": 288.175
+},
+{
+"w": "in",
+"start": 288.315,
+"end": 288.375
+},
+{
+"w": "Segor,",
+"start": 288.535,
+"end": 289.176
+},
+{
+"w": "so",
+"start": 289.756,
+"end": 289.876
+},
+{
+"w": "they",
+"start": 289.936,
+"end": 290.056
+},
+{
+"w": "lived",
+"start": 290.136,
+"end": 290.496
+},
+{
+"w": "together",
+"start": 290.656,
+"end": 291.136
+},
+{
+"w": "in",
+"start": 291.576,
+"end": 291.636
+},
+{
+"w": "a",
+"start": 291.716,
+"end": 291.776
+},
+{
+"w": "cave.",
+"start": 291.836,
+"end": 292.176
+},
+{
+"w": "The",
+"start": 293.456,
+"end": 293.556
+},
+{
+"w": "older",
+"start": 293.676,
+"end": 293.876
+},
+{
+"w": "daughter",
+"start": 293.956,
+"end": 294.216
+},
+{
+"w": "said",
+"start": 294.316,
+"end": 294.536
+},
+{
+"w": "to",
+"start": 294.656,
+"end": 294.756
+},
+{
+"w": "the",
+"start": 294.856,
+"end": 294.956
+},
+{
+"w": "younger,",
+"start": 295.016,
+"end": 295.316
+},
+{
+"w": "\u201cOur",
+"start": 295.556,
+"end": 295.616
+},
+{
+"w": "father",
+"start": 295.696,
+"end": 296.056
+},
+{
+"w": "is",
+"start": 296.176,
+"end": 296.256
+},
+{
+"w": "old,",
+"start": 296.396,
+"end": 296.536
+},
+{
+"w": "and",
+"start": 296.936,
+"end": 297.016
+},
+{
+"w": "no",
+"start": 297.096,
+"end": 297.196
+},
+{
+"w": "one",
+"start": 297.376,
+"end": 297.456
+},
+{
+"w": "on",
+"start": 297.556,
+"end": 297.616
+},
+{
+"w": "earth",
+"start": 297.696,
+"end": 297.876
+},
+{
+"w": "will",
+"start": 297.996,
+"end": 298.136
+},
+{
+"w": "come",
+"start": 298.176,
+"end": 298.576
+},
+{
+"w": "to",
+"start": 298.696,
+"end": 298.796
+},
+{
+"w": "us",
+"start": 299.036,
+"end": 299.136
+},
+{
+"w": "as",
+"start": 299.456,
+"end": 299.516
+},
+{
+"w": "is",
+"start": 299.636,
+"end": 299.696
+},
+{
+"w": "the",
+"start": 299.756,
+"end": 299.836
+},
+{
+"w": "way",
+"start": 299.916,
+"end": 300.096
+},
+{
+"w": "throughout",
+"start": 300.196,
+"end": 300.656
+},
+{
+"w": "the",
+"start": 300.776,
+"end": 300.896
+},
+{
+"w": "earth.\u201d",
+"start": 300.996,
+"end": 301.136
+},
+{
+"w": "\u201cCome,",
+"start": 302.296,
+"end": 302.516
+},
+{
+"w": "let\u2019s",
+"start": 303.156,
+"end": 303.316
+},
+{
+"w": "give",
+"start": 303.356,
+"end": 303.536
+},
+{
+"w": "our",
+"start": 303.616,
+"end": 303.716
+},
+{
+"w": "father",
+"start": 303.856,
+"end": 304.336
+},
+{
+"w": "wine,",
+"start": 304.396,
+"end": 304.756
+},
+{
+"w": "lie",
+"start": 305.096,
+"end": 305.576
+},
+{
+"w": "with",
+"start": 305.636,
+"end": 305.776
+},
+{
+"w": "him,",
+"start": 305.836,
+"end": 305.976
+},
+{
+"w": "and",
+"start": 306.396,
+"end": 306.456
+},
+{
+"w": "raise",
+"start": 306.496,
+"end": 306.836
+},
+{
+"w": "up",
+"start": 306.976,
+"end": 307.036
+},
+{
+"w": "children",
+"start": 307.196,
+"end": 307.737
+},
+{
+"w": "from",
+"start": 307.897,
+"end": 308.017
+},
+{
+"w": "our",
+"start": 308.137,
+"end": 308.217
+},
+{
+"w": "father.\u201d",
+"start": 308.277,
+"end": 308.597
+},
+{
+"w": "That",
+"start": 309.457,
+"end": 309.577
+},
+{
+"w": "night",
+"start": 309.677,
+"end": 309.897
+},
+{
+"w": "they",
+"start": 309.977,
+"end": 310.117
+},
+{
+"w": "gave",
+"start": 310.197,
+"end": 310.457
+},
+{
+"w": "their",
+"start": 310.537,
+"end": 310.737
+},
+{
+"w": "father",
+"start": 310.857,
+"end": 311.337
+},
+{
+"w": "wine.",
+"start": 311.397,
+"end": 311.797
+},
+{
+"w": "The",
+"start": 311.957,
+"end": 312.037
+},
+{
+"w": "older",
+"start": 312.197,
+"end": 312.377
+},
+{
+"w": "daughter",
+"start": 312.457,
+"end": 312.937
+},
+{
+"w": "lay",
+"start": 312.997,
+"end": 313.237
+},
+{
+"w": "with",
+"start": 313.377,
+"end": 313.537
+},
+{
+"w": "him",
+"start": 313.637,
+"end": 313.817
+},
+{
+"w": "that",
+"start": 313.997,
+"end": 314.217
+},
+{
+"w": "night.",
+"start": 314.277,
+"end": 314.637
+},
+{
+"w": "He",
+"start": 314.717,
+"end": 314.797
+},
+{
+"w": "did",
+"start": 314.877,
+"end": 314.997
+},
+{
+"w": "not",
+"start": 315.057,
+"end": 315.197
+},
+{
+"w": "know",
+"start": 315.237,
+"end": 315.457
+},
+{
+"w": "when",
+"start": 315.597,
+"end": 315.697
+},
+{
+"w": "he",
+"start": 315.737,
+"end": 315.797
+},
+{
+"w": "slept",
+"start": 315.877,
+"end": 316.197
+},
+{
+"w": "or",
+"start": 316.477,
+"end": 316.537
+},
+{
+"w": "when",
+"start": 316.657,
+"end": 316.797
+},
+{
+"w": "he",
+"start": 316.857,
+"end": 316.917
+},
+{
+"w": "rose.",
+"start": 316.997,
+"end": 317.437
+},
+{
+"w": "The",
+"start": 317.497,
+"end": 317.577
+},
+{
+"w": "next",
+"start": 317.677,
+"end": 317.817
+},
+{
+"w": "day",
+"start": 318.017,
+"end": 318.497
+},
+{
+"w": "the",
+"start": 318.537,
+"end": 318.657
+},
+{
+"w": "older",
+"start": 318.857,
+"end": 319.077
+},
+{
+"w": "said,",
+"start": 319.217,
+"end": 319.577
+},
+{
+"w": "\u201cLast",
+"start": 319.677,
+"end": 319.917
+},
+{
+"w": "night",
+"start": 320.077,
+"end": 320.537
+},
+{
+"w": "I",
+"start": 320.657,
+"end": 320.717
+},
+{
+"w": "lay",
+"start": 320.817,
+"end": 321.037
+},
+{
+"w": "with",
+"start": 321.177,
+"end": 321.317
+},
+{
+"w": "our",
+"start": 321.477,
+"end": 321.557
+},
+{
+"w": "father.",
+"start": 321.677,
+"end": 322.217
+},
+{
+"w": "Let\u2019s",
+"start": 322.357,
+"end": 322.497
+},
+{
+"w": "give",
+"start": 322.557,
+"end": 322.697
+},
+{
+"w": "him",
+"start": 322.737,
+"end": 322.797
+},
+{
+"w": "wine",
+"start": 322.957,
+"end": 323.437
+},
+{
+"w": "again",
+"start": 323.517,
+"end": 323.897
+},
+{
+"w": "tonight;",
+"start": 324.017,
+"end": 324.457
+},
+{
+"w": "you",
+"start": 324.517,
+"end": 324.577
+},
+{
+"w": "go",
+"start": 324.657,
+"end": 324.997
+},
+{
+"w": "in",
+"start": 325.257,
+"end": 325.317
+},
+{
+"w": "and",
+"start": 325.397,
+"end": 325.457
+},
+{
+"w": "lie",
+"start": 325.517,
+"end": 326.018
+},
+{
+"w": "with",
+"start": 326.038,
+"end": 326.178
+},
+{
+"w": "him,",
+"start": 326.238,
+"end": 326.438
+},
+{
+"w": "so",
+"start": 326.578,
+"end": 326.718
+},
+{
+"w": "we",
+"start": 326.778,
+"end": 326.838
+},
+{
+"w": "may",
+"start": 326.918,
+"end": 327.018
+},
+{
+"w": "raise",
+"start": 327.098,
+"end": 327.438
+},
+{
+"w": "up",
+"start": 327.558,
+"end": 327.638
+},
+{
+"w": "children",
+"start": 327.778,
+"end": 328.338
+},
+{
+"w": "from",
+"start": 328.478,
+"end": 328.938
+},
+{
+"w": "him.\u201d",
+"start": 329.458,
+"end": 329.558
+},
+{
+"w": "That",
+"start": 329.718,
+"end": 329.818
+},
+{
+"w": "night",
+"start": 329.918,
+"end": 330.098
+},
+{
+"w": "they",
+"start": 330.298,
+"end": 330.378
+},
+{
+"w": "gave",
+"start": 330.458,
+"end": 330.758
+},
+{
+"w": "their",
+"start": 330.818,
+"end": 331.018
+},
+{
+"w": "father",
+"start": 331.118,
+"end": 331.618
+},
+{
+"w": "wine",
+"start": 331.678,
+"end": 332.578
+},
+{
+"w": "again.",
+"start": 332.658,
+"end": 332.938
+},
+{
+"w": "The",
+"start": 333.278,
+"end": 333.378
+},
+{
+"w": "younger",
+"start": 333.438,
+"end": 333.698
+},
+{
+"w": "daughter",
+"start": 333.798,
+"end": 334.098
+},
+{
+"w": "lay",
+"start": 334.178,
+"end": 334.418
+},
+{
+"w": "with",
+"start": 334.518,
+"end": 334.658
+},
+{
+"w": "him;",
+"start": 334.718,
+"end": 334.858
+},
+{
+"w": "he",
+"start": 335.758,
+"end": 335.838
+},
+{
+"w": "did",
+"start": 335.918,
+"end": 336.038
+},
+{
+"w": "not",
+"start": 336.098,
+"end": 336.218
+},
+{
+"w": "know",
+"start": 336.278,
+"end": 336.438
+},
+{
+"w": "when",
+"start": 336.598,
+"end": 336.738
+},
+{
+"w": "he",
+"start": 336.778,
+"end": 336.838
+},
+{
+"w": "slept",
+"start": 336.938,
+"end": 337.218
+},
+{
+"w": "nor",
+"start": 337.338,
+"end": 337.598
+},
+{
+"w": "when",
+"start": 337.718,
+"end": 337.858
+},
+{
+"w": "he",
+"start": 337.918,
+"end": 337.978
+},
+{
+"w": "rose.",
+"start": 338.058,
+"end": 338.458
+},
+{
+"w": "Both",
+"start": 339.098,
+"end": 339.298
+},
+{
+"w": "daughters",
+"start": 339.438,
+"end": 339.818
+},
+{
+"w": "of",
+"start": 340.398,
+"end": 340.458
+},
+{
+"w": "Lot",
+"start": 340.498,
+"end": 340.738
+},
+{
+"w": "conceived",
+"start": 340.858,
+"end": 341.418
+},
+{
+"w": "by",
+"start": 341.558,
+"end": 341.658
+},
+{
+"w": "their",
+"start": 341.718,
+"end": 341.858
+},
+{
+"w": "father.",
+"start": 341.898,
+"end": 342.238
+},
+{
+"w": "The",
+"start": 342.458,
+"end": 342.558
+},
+{
+"w": "older",
+"start": 342.678,
+"end": 342.898
+},
+{
+"w": "bore",
+"start": 342.978,
+"end": 343.198
+},
+{
+"w": "a",
+"start": 343.258,
+"end": 343.318
+},
+{
+"w": "son,",
+"start": 343.318,
+"end": 343.558
+},
+{
+"w": "and",
+"start": 343.738,
+"end": 343.798
+},
+{
+"w": "named",
+"start": 343.878,
+"end": 344.178
+},
+{
+"w": "him",
+"start": 344.218,
+"end": 344.398
+},
+{
+"w": "Moab,",
+"start": 344.559,
+"end": 345.039
+},
+{
+"w": "\u201cFrom",
+"start": 345.099,
+"end": 345.219
+},
+{
+"w": "my",
+"start": 345.279,
+"end": 345.379
+},
+{
+"w": "father.\u201d",
+"start": 345.459,
+"end": 345.819
+},
+{
+"w": "He",
+"start": 346.159,
+"end": 346.259
+},
+{
+"w": "became",
+"start": 346.359,
+"end": 346.679
+},
+{
+"w": "the",
+"start": 346.739,
+"end": 346.799
+},
+{
+"w": "father",
+"start": 346.859,
+"end": 347.239
+},
+{
+"w": "of",
+"start": 347.319,
+"end": 347.379
+},
+{
+"w": "the",
+"start": 347.439,
+"end": 347.499
+},
+{
+"w": "Moabites",
+"start": 347.579,
+"end": 348.279
+},
+{
+"w": "to",
+"start": 348.459,
+"end": 348.579
+},
+{
+"w": "this",
+"start": 348.659,
+"end": 348.799
+},
+{
+"w": "day.",
+"start": 348.979,
+"end": 349.239
+},
+{
+"w": "The",
+"start": 350.299,
+"end": 350.359
+},
+{
+"w": "younger",
+"start": 350.419,
+"end": 350.699
+},
+{
+"w": "bore",
+"start": 350.759,
+"end": 350.979
+},
+{
+"w": "a",
+"start": 351.039,
+"end": 351.099
+},
+{
+"w": "son,",
+"start": 351.099,
+"end": 351.319
+},
+{
+"w": "and",
+"start": 351.679,
+"end": 351.759
+},
+{
+"w": "named",
+"start": 351.819,
+"end": 352.019
+},
+{
+"w": "him",
+"start": 352.059,
+"end": 352.139
+},
+{
+"w": "Amman,",
+"start": 352.299,
+"end": 352.779
+},
+{
+"w": "\u201cSon",
+"start": 353.199,
+"end": 353.359
+},
+{
+"w": "of",
+"start": 353.459,
+"end": 353.519
+},
+{
+"w": "my",
+"start": 353.599,
+"end": 353.679
+},
+{
+"w": "family.\u201d",
+"start": 353.779,
+"end": 354.199
+},
+{
+"w": "He",
+"start": 354.639,
+"end": 354.759
+},
+{
+"w": "became",
+"start": 354.859,
+"end": 355.159
+},
+{
+"w": "the",
+"start": 355.219,
+"end": 355.279
+},
+{
+"w": "father",
+"start": 355.359,
+"end": 355.699
+},
+{
+"w": "of",
+"start": 355.819,
+"end": 355.879
+},
+{
+"w": "the",
+"start": 355.899,
+"end": 355.999
+},
+{
+"w": "Ammanites",
+"start": 356.159,
+"end": 356.699
+},
+{
+"w": "to",
+"start": 356.799,
+"end": 356.899
+},
+{
+"w": "this",
+"start": 356.999,
+"end": 357.139
+},
+{
+"w": "day.",
+"start": 357.319,
+"end": 357.539
+}
+],
+"timingChecks": "Evidence-based fixes to data/lyrics.json, after tools/timing.py. Two local CTC models (base, large) agree within 0.15 s on 798 of 810 words. Line starts after a pause were checked against the separated vocal's onset (energy rise of 12 dB over the gap). Only lines where the onset AND in-order Whisper both put the first word earlier than CTC are moved, to the onset:   line 18 'Lot went out' 66.36 -> 66.10 (onset 66.09, Whisper 65.88)   line 55 'Save your life' 182.21 -> 181.86 (onset 181.85, Whisper 181.72)   line 56 \"don't stop\" 185.21 -> 184.75 (onset 184.71, Whisper 184.78) Nobody has checked the timing by ear."
+}

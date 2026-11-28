@@ -1,0 +1,697 @@
+{
+ "title": "Sodom (Genesis 19)",
+ "fps": 60,
+ "tier": "ultra",
+ "samples": 8,
+ "scenes": [
+  {
+   "at": "0s",
+   "slug": "title",
+   "screen": "Copper dusk over the white salt plain: the black-walled city on its mound, the Salt Sea beyond, Moab red; the camera glides low over the cracked crust towards the gate; the title stands in the sky.",
+   "purpose": "Copper dusk over the white salt plain",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "title over the opening bars"
+  },
+  {
+   "at": 0,
+   "slug": "two-came",
+   "screen": "Two steady silver flames come up the white road towards the gate out of the dusk; their cold light runs over the salt crust and the gate towers.",
+   "purpose": "Two steady silver flames come up the white road towards the gate out of the dusk; their cold light runs over the salt crust and the gate towers.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 1,
+   "slug": "lot-sat",
+   "screen": "In the gate passage the brass lantern sits on the stone bench; its star-shaped light is thrown over the brick vault; a palm stirs outside.",
+   "purpose": "In the gate passage the brass lantern sits on the stone bench; its star-shaped light is thrown over the brick vault; a palm stirs outside.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 2,
+   "slug": "rose-bowed",
+   "screen": "The lantern lifts off the bench and swings out towards the two flames; on \"bowed\" it dips right down to the paving and knocks once.",
+   "purpose": "The lantern lifts off the bench and swings out towards the two flames; on \"bowed\" it dips right down to the paving and knocks once.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 3,
+   "slug": "face-to-earth",
+   "screen": "Close on the paving: the lantern down on the stones, its stars spilled flat across the ground towards the silver light.",
+   "purpose": "Close on the paving",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 4,
+   "slug": "come-home",
+   "screen": "The lantern rises and swings towards the square; its star light runs ahead along the wall to the cedar door under the porch.",
+   "purpose": "The lantern rises and swings towards the square; its star light runs ahead along the wall to the cedar door under the porch.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 5,
+   "slug": "wash-feet",
+   "screen": "By the door a jug tips and water pours into a stone basin; the silver light trembles in the water.",
+   "purpose": "By the door a jug tips and water pours into a stone basin; the silver light trembles in the water.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 6,
+   "slug": "rise-early",
+   "screen": "Through the gate: the road going out across the darkening plain towards the far mountains, empty.",
+   "purpose": "Through the gate",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 7,
+   "slug": "sleep-street",
+   "screen": "In the open square by the cistern the two silver flames stand still; the lantern circles them, swinging.",
+   "purpose": "In the open square by the cistern the two silver flames stand still; the lantern circles them, swinging.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 8,
+   "slug": "came-in",
+   "screen": "The lantern swings again and again, urging; the two flames follow it under the porch; the cedar door swings open and closes behind them.",
+   "purpose": "The lantern swings again and again, urging; the two flames follow it under the porch; the cedar door swings open and closes behind them.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 9,
+   "slug": "feast",
+   "screen": "Inside the room: flat rounds of unleavened bread puff on a hot stone by the hearth; bowls set down on a low table.",
+   "purpose": "Inside the room",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 10,
+   "slug": "they-ate",
+   "screen": "The low table in the room: the two silver flames over it, the brass lantern beside; a round of bread breaks.",
+   "purpose": "The low table in the room",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "one short line and the bars before the next verse"
+  },
+  {
+   "at": 11,
+   "slug": "before-sleep",
+   "screen": "The room at night: the lantern turned low, the flames still; through the high window an orange glow begins to move on the ceiling.",
+   "purpose": "The room at night",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 12,
+   "slug": "surrounded",
+   "screen": "High over the dark roofs: torches pour out of every lane into the square and close round the house in a ring.",
+   "purpose": "High over the dark roofs",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 13,
+   "slug": "young-old",
+   "screen": "Low in the square: torches of every height, tall and short, crowding in, thick smoke rolling, their light scrubbing the walls.",
+   "purpose": "Low in the square",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 14,
+   "slug": "where-men",
+   "screen": "The torches swing towards the porch; their shadows thrash across the cedar door; dust shakes from the lintel.",
+   "purpose": "The torches swing towards the porch; their shadows thrash across the cedar door; dust shakes from the lintel.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 16,
+   "slug": "bring-out",
+   "screen": "The torches press in under the porch roof, held high; smoke pours along the beams; the door shudders on its bar.",
+   "purpose": "The torches press in under the porch roof, held high; smoke pours along the beams; the door shudders on its bar.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 18,
+   "slug": "shut-door",
+   "screen": "The door opens a hand's width; the brass lantern comes out under the porch, and the door shuts hard behind it.",
+   "purpose": "The door opens a hand's width; the brass lantern comes out under the porch, and the door shuts hard behind it.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 20,
+   "slug": "please-brothers",
+   "screen": "The brass lantern alone under the porch before the sea of torches, its stars thrown over the smoke.",
+   "purpose": "The brass lantern alone under the porch before the sea of torches, its stars thrown over the smoke.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 22,
+   "slug": "two-daughters",
+   "screen": "Inside, behind a lattice, two small copper lanterns hang side by side in the dark; they shrink back as the torchlight flickers through.",
+   "purpose": "Inside, behind a lattice, two small copper lanterns hang side by side in the dark; they shrink back as the torchlight flickers through.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 24,
+   "slug": "roof-shelter",
+   "screen": "Up into the roof beams over the two silver flames in the room: the shelter of the roof.",
+   "purpose": "Up into the roof beams over the two silver flames in the room",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 26,
+   "slug": "stand-back",
+   "screen": "The torches surge forward at once; a pole cracks across the porch post in a burst of sparks.",
+   "purpose": "The torches surge forward at once; a pole cracks across the porch post in a burst of sparks.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 28,
+   "slug": "pressed",
+   "screen": "The brass lantern is shoved back against the door, swinging hard and ringing on its chain.",
+   "purpose": "The brass lantern is shoved back against the door, swinging hard and ringing on its chain.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 29,
+   "slug": "break-door",
+   "screen": "Inside: the door bows against its bar; the studs rattle; dust falls; the bar bends.",
+   "purpose": "Inside",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 30,
+   "slug": "pulled-in",
+   "screen": "The door opens a crack; a thread of silver light reaches out, draws the lantern in, and the door slams.",
+   "purpose": "The door opens a crack; a thread of silver light reaches out, draws the lantern in, and the door slams.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "the line and the instrumental bars after it"
+  },
+  {
+   "at": 32,
+   "slug": "blind",
+   "screen": "A hard silver flash bursts from every crack of the door; every torch in the square goes out at once to a red smoulder.",
+   "purpose": "A hard silver flash bursts from every crack of the door; every torch in the square goes out at once to a red smoulder.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 33,
+   "slug": "wore-out",
+   "screen": "The smouldering torches wander the dark square, bumping blank walls, passing the door again and again without finding it.",
+   "purpose": "The smouldering torches wander the dark square, bumping blank walls, passing the door again and again without finding it.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 35,
+   "slug": "anyone-here",
+   "screen": "Inside: the silver light passes over the household one by one: the brass lantern, the alabaster lantern, the two copper lanterns.",
+   "purpose": "Inside",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "one sung question over three lines"
+  },
+  {
+   "at": 38,
+   "slug": "out-of-place",
+   "screen": "The silver light runs out under the door and along the dark lane, showing the way.",
+   "purpose": "The silver light runs out under the door and along the dark lane, showing the way.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 39,
+   "slug": "outcry",
+   "screen": "From the rooftop: the dark city, and over it the cloud ceiling lit dull red from beneath, lowering.",
+   "purpose": "From the rooftop",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "three sung lines of one warning"
+  },
+  {
+   "at": 42,
+   "slug": "to-kin",
+   "screen": "The brass lantern hurries down the dark lane to another door, where two lanterns hang unlit on their hooks.",
+   "purpose": "The brass lantern hurries down the dark lane to another door, where two lanterns hang unlit on their hooks.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "two lines and the breath after"
+  },
+  {
+   "at": 44,
+   "slug": "get-up",
+   "screen": "The brass lantern swings hard before the two dark lanterns; its stars flash over them and over the shut door.",
+   "purpose": "The brass lantern swings hard before the two dark lanterns; its stars flash over them and over the shut door.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 46,
+   "slug": "nonsense",
+   "screen": "The two dark lanterns sway idly and stay dark; the door swings shut in the light.",
+   "purpose": "The two dark lanterns sway idly and stay dark; the door swings shut in the light.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 47,
+   "slug": "dawn",
+   "screen": "Grey-lilac dawn over the flat roofs; in the courtyard the two silver flames burn, and the brass lantern turns towards them.",
+   "purpose": "Grey-lilac dawn over the flat roofs; in the courtyard the two silver flames burn, and the brass lantern turns towards them.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 48,
+   "slug": "take-wife",
+   "screen": "The alabaster lantern and the two copper lanterns, lit, come out into the courtyard into the silver light.",
+   "purpose": "The alabaster lantern and the two copper lanterns, lit, come out into the courtyard into the silver light.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 49,
+   "slug": "sweep-away",
+   "screen": "From the wall: a hot wind lifts salt dust off the plain in long sheets under a yellowing sky.",
+   "purpose": "From the wall",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "the line and the bars after it"
+  },
+  {
+   "at": 50,
+   "slug": "took-hand",
+   "screen": "The four lanterns tremble; on \"took his hand\" a thread of silver light runs from a flame to the brass lantern's ring.",
+   "purpose": "The four lanterns tremble; on \"took his hand\" a thread of silver light runs from a flame to the brass lantern's ring.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 51,
+   "slug": "all-hands",
+   "screen": "More threads run out: to the alabaster lantern, to each copper lantern; all four are held.",
+   "purpose": "More threads run out",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 53,
+   "slug": "spared",
+   "screen": "The four lanterns are drawn together through the courtyard door and across the square towards the gate.",
+   "purpose": "The four lanterns are drawn together through the courtyard door and across the square towards the gate.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 54,
+   "slug": "brought-out",
+   "screen": "Out of the gate onto the white plain; the procession goes on before the camera, the dark gate behind.",
+   "purpose": "Out of the gate onto the white plain; the procession goes on before the camera, the dark gate behind.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 56,
+   "slug": "escape",
+   "screen": "Wide over the plain at dawn: the small procession on the salt road towards the far mountain.",
+   "purpose": "Wide over the plain at dawn",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "the long sung line"
+  },
+  {
+   "at": 58,
+   "slug": "please-lord",
+   "screen": "On the road the brass lantern stops, swings round to the flames and bows.",
+   "purpose": "On the road the brass lantern stops, swings round to the flames and bows.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 59,
+   "slug": "mercy",
+   "screen": "The silver light comes over the brass lantern until every star in it burns.",
+   "purpose": "The silver light comes over the brass lantern until every star in it burns.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "three sung lines of one plea"
+  },
+  {
+   "at": 62,
+   "slug": "cannot-reach",
+   "screen": "The mountain: sheer ledges of red sandstone, gullies, the road climbing out of sight.",
+   "purpose": "The mountain",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 64,
+   "slug": "little-place",
+   "screen": "At the foot of the mountain a little white town on its knoll: Segor, a few houses round a gate.",
+   "purpose": "At the foot of the mountain a little white town on its knoll",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "three sung lines of one plea"
+  },
+  {
+   "at": 67,
+   "slug": "spared-life",
+   "screen": "The brass lantern bows low before the two flames on the road.",
+   "purpose": "The brass lantern bows low before the two flames on the road.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 68,
+   "slug": "grant",
+   "screen": "A silver flame brightens, and its light goes out over the plain and rests on far Segor.",
+   "purpose": "A silver flame brightens, and its light goes out over the plain and rests on far Segor.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 70,
+   "slug": "hurry",
+   "screen": "The procession hurries along the road up the knoll towards the little gate.",
+   "purpose": "The procession hurries along the road up the knoll towards the little gate.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 72,
+   "slug": "sunrise",
+   "screen": "The sun's rim over the mountains of Moab: the first gold light runs across the plain and strikes Segor's white walls as the lanterns pass in.",
+   "purpose": "The sun's rim over the mountains of Moab",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 74,
+   "slug": "fire",
+   "screen": "From the road above the plain: the sky over the city turns sulphur; burning stones fall far off out of a low cloud onto the black walls.",
+   "purpose": "From the road above the plain",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 77,
+   "slug": "overthrew",
+   "screen": "The plain shudders: palms and tamarisks bow in a hot blast; the salt crust lights from beneath, orange.",
+   "purpose": "The plain shudders",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 80,
+   "slug": "looked-back",
+   "screen": "On the road the alabaster lantern stops and turns its open side back towards the burning city; the fire's light pours into it.",
+   "purpose": "On the road the alabaster lantern stops and turns its open side back towards the burning city; the fire's light pours into it.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 81,
+   "slug": "pillar",
+   "screen": "Her glow dies; salt crystals climb over the alabaster and close over it into a tall white pillar.",
+   "purpose": "Her glow dies; salt crystals climb over the alabaster and close over it into a tall white pillar.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "the line and the bars after it"
+  },
+  {
+   "at": 82,
+   "slug": "abraam",
+   "screen": "Cool morning on a bare limestone height far to the west: a single standing stone; the camera rises past it.",
+   "purpose": "Cool morning on a bare limestone height far to the west",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 85,
+   "slug": "looked-toward",
+   "screen": "Over the standing stone: the land falling away east to the plain, far below in haze.",
+   "purpose": "Over the standing stone",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 87,
+   "slug": "furnace",
+   "screen": "Far below, a great column of smoke rises off the plain like a furnace, lit red beneath.",
+   "purpose": "Far below, a great column of smoke rises off the plain like a furnace, lit red beneath.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 89,
+   "slug": "remembered",
+   "screen": "The column, and at its edge, small and far, one amber spark moving away into the hills: Lot brought out.",
+   "purpose": "The column, and at its edge, small and far, one amber spark moving away into the hills",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "four sung lines of one sentence"
+  },
+  {
+   "at": 93,
+   "slug": "cave",
+   "screen": "The red mountain at dusk: the brass lantern and the two copper lanterns go into the mouth of a cave in the sandstone ledges.",
+   "purpose": "The red mountain at dusk",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "three sung lines of one sentence"
+  },
+  {
+   "at": 96,
+   "slug": "father-old",
+   "screen": "Inside the cave: the brass lantern hangs low and tarnished on a peg; the two copper lanterns beside the rippled wall; empty land beyond the mouth.",
+   "purpose": "Inside the cave",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "three sung lines of one speech"
+  },
+  {
+   "at": 99,
+   "slug": "wine",
+   "screen": "A wine jar tips; dark wine pours into a clay cup on the rock.",
+   "purpose": "A wine jar tips; dark wine pours into a clay cup on the rock.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 102,
+   "slug": "night-one",
+   "screen": "Night over the cave mouth, the stars turning; inside, the brass lantern's flame sinks to a coal.",
+   "purpose": "Night over the cave mouth, the stars turning; inside, the brass lantern's flame sinks to a coal.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "four sung lines of one night"
+  },
+  {
+   "at": 106,
+   "slug": "next-day",
+   "screen": "Hot day light at the cave mouth; the jar and the cup on the rock; a shadow crosses them.",
+   "purpose": "Hot day light at the cave mouth; the jar and the cup on the rock; a shadow crosses them.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "five sung lines of one speech"
+  },
+  {
+   "at": 111,
+   "slug": "night-two",
+   "screen": "Night again at the cave mouth; the stars turning; the brass lantern low and dim.",
+   "purpose": "Night again at the cave mouth; the stars turning; the brass lantern low and dim.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "four sung lines of one night"
+  },
+  {
+   "at": 115,
+   "slug": "conceived",
+   "screen": "In each copper lantern a second small flame kindles beside the first.",
+   "purpose": "In each copper lantern a second small flame kindles beside the first.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 116,
+   "slug": "moab",
+   "screen": "Dawn over the eastern hills beyond the sea: from one small light, a line of lights goes out along the ridges.",
+   "purpose": "Dawn over the eastern hills beyond the sea",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)"
+  },
+  {
+   "at": 119,
+   "slug": "amman",
+   "screen": "A second line of lights goes out along another valley to the north, until the hills are strung with them.",
+   "purpose": "A second line of lights goes out along another valley to the north, until the hills are strung with them.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "three sung lines and the closing phrase"
+  },
+  {
+   "at": "358.6s",
+   "slug": "end",
+   "screen": "The plain below at dawn, the sea, the white pillar small on the empty road; the title again.",
+   "purpose": "The plain below at dawn, the sea, the white pillar small on the empty road; the title again.",
+   "leaves": "cut on the beat, the camera still moving",
+   "carries": "one night and one morning in the cities of the plain, then the height, the cave and the hills",
+   "words": "sharp overlay type travelling with the camera, clear of bright sky",
+   "overlay": "lyrics as their own sharp type layer (Song film procedure)",
+   "hold": "end title over the closing bars"
+  }
+ ]
+}
