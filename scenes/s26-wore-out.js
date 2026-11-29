@@ -7,5 +7,5 @@ export default shot('s26-wore-out', {
   sky: { hour: 'night', az: 250, moonAz: 120, moonEl: 34, extent: 20, center: [6, TY, 57] },
   build(S, P) { cityStage(S, { at: [6, 57] }); const tb = W('struck', P.from - 5) - 0.05; const M = mob(S, P, { n: 44, press: () => 0.8, blind: tb, lights: 3 }); return { update(t) { M.set(t); } }; },
   exposure: 1.4,
-  camera: (P) => rig({ from: P.from, to: P.to, path: [[13.5, TY + 2.2, 66.5], [11.5, TY + 2.4, 68.0], [9.0, TY + 2.6, 69.0]], look: [[5.0, TY + 1.0, 56.0], [5.0, TY + 1.0, 56.5], [5.5, TY + 1.0, 57.0]], fov: [44, 42], handheld: 0.12 }),
+  camera: (P) => rig({ from: P.from, to: P.to, path: [[11.0, TY + 2.2, 67.5], [9.5, TY + 2.4, 68.5], [7.5, TY + 2.6, 69.2]], look: [[5.0, TY + 1.0, 56.0], [5.0, TY + 1.0, 56.5], [5.5, TY + 1.0, 57.0]], fov: [44, 42], handheld: 0.12 }),
 });

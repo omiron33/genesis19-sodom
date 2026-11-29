@@ -39,3 +39,12 @@ Not fixed, and why (one fix round only):
   s49 no city visible under the falling fire at that distance; s48 no sun rim; torch poles carried in the air;
   flat fan-shaped scrub; cave mouth edge is a hard cut-out; s63 second flame small and a stray line in the cave.
   Each needs new geometry or staging beyond one bounded round.
+
+# Panel on the finished v1 (1080p film), and v2
+
+A second fresh panel saw the encoded v1: **A 6, B 6, C 6.5**, no hard-rule breaches. v2 fixed, among others:
+Segor larger and white with the silver light travelling to it (s44, s46); Lot's bow no longer sinks into the salt
+(s45); the long holds in s24 and s28 given action; torch flames with rounded roots; visible water (s06) and wine
+(s59); a wider smoke column; the night room brighter (s12); the torches wander further (s26); daughters' lanterns
+lit alike (s19); bread breaks beside the table (s11); closer frames for s38, s44, s62, s63; heavier lyric shade on the
+pale plain and the eastern hills. v2 has not been rescored.

@@ -9,7 +9,7 @@ export default shot('s19-two-daughters', {
   sky: { hour: 'night', az: 250, moonAz: 120, moonEl: 34, extent: 12, center: [16, TY, 60] },
   build(S, P) {
     cityStage(S, { at: [14, 56] }); const B = roomStage(S, { fill: 0.15 }); const td = W('daughters', P.from);
-    const D = [0, 1].map((i) => lantern(S, { kind: 'copper', I: 2.4, s: 0.85, shadow: i === 0, seed: 4 + i }));
+    const D = [0, 1].map((i) => lantern(S, { kind: 'copper', I: 2.4, s: 0.85, shadow: false, seed: 4 + i }));
     const go = D.map((L, i) => carried(L, (t) => { const k = Math.min(1, Math.max(0, (t - td + 0.2) / 1.2)); return [16.6 + i * 0.55, TY + 1.55 - 0.05 * k, 62.6 + 0.6 * (k * k * (3 - 2 * k))]; }, P.from - 2, { damp: 1.2 }));
     const glo = new THREE.PointLight(new THREE.Color(1.0, 0.42, 0.14), 0, 0, 2); glo.position.set(15.0, TY + 1.6, 58.5); S.scene.add(glo);
     return { update(t) { B.set(t, 0.2); go.forEach((g) => g(t, 0.9)); glo.intensity = 1.6 * flick(t, 2) * (0.6 + 0.4 * Math.sin(t * 3.1) * Math.sin(t * 1.7)); } };

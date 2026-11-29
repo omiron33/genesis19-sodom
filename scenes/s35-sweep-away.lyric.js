@@ -2,4 +2,4 @@
 import scene from '/song/scenes/s35-sweep-away.js';
 import { layer, gauge, titleCard, ease } from '/song/lib/type.js';
 
-export default (P) => layer(P, scene(P), { sy: -0.7, sx: 0, frac: 0.74, shade: 0.75, aspect: 3 });
+export default (P) => layer(P, scene(P), { sy: -0.7, sx: 0, frac: 0.74, shade: 0.85, aspect: 3 });

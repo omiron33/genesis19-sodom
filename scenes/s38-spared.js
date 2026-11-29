@@ -10,5 +10,5 @@ export default shot('s38-spared', {
     const Q = procession(S, P, pts, (t) => 0.14 + 0.22 * (t - P.from) / (P.to - P.from));
     return { update(t) { Q.set(t); } };
   },
-  camera: (P) => rig({ from: P.from, to: P.to, path: [[-1.5, TY + 2.2, 71.5], [-1.2, TY + 2.0, 72.5]], look: [[6.0, TY + 1.3, 63.0], [3.5, TY + 1.3, 67.5]], fov: [46, 46], handheld: 0.15 }),
+  camera: (P) => rig({ from: P.from, to: P.to, path: [[6.0, TY + 1.8, 64.5], [1.5, TY + 1.7, 70.5]], look: [[10.0, TY + 1.3, 59.0], [2.0, TY + 1.3, 74.5]], fov: [46, 46], handheld: 0.15 }),
 });
